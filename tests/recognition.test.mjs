@@ -71,8 +71,8 @@ for (const [lang, route] of Object.entries(routes)) {
       if (url.hash) assert.ok(read(target).includes(`id="${url.hash.slice(1)}"`), `Missing anchor ${a.href}`);
     }
     for (const profile of lang === 'en' ? ['/', '/about/'] : ['/ru/', '/ru/about/']) {
-      const ideas = read(profile + 'index.html').match(/<section id="ideas"[\s\S]*?<\/section>/)[0];
-      assert.ok(tags(ideas, 'a').some(a => a.href === route), 'Recognition must be discoverable from the ideas area');
+      const writing = [...read(profile + 'index.html').matchAll(/<section id="(?:ideas|books)"[\s\S]*?<\/section>/g)].map(match => match[0]).join('');
+      assert.ok(tags(writing, 'a').some(a => a.href === route), 'Recognition must be discoverable from the books or ideas area');
     }
   });
 }

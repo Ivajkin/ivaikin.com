@@ -7,6 +7,7 @@ import { homeLocales as locales, homePaths as paths, recommendations, recommenda
 
 import {renderBookCards} from './book-cards.mjs';
 import {homeEvidence} from '../content/home-evidence.mjs';
+import {visualCopy} from '../content/home-visual.mjs';
 
 import { recognitionPaths, recognitionLocales } from '../content/recognition.mjs';
 
@@ -23,7 +24,7 @@ for (const name of ['home.js', 'home.css']) {
 }
 
 function render(lang, base) {
-  const c={...base,...homeEvidence[lang]};
+  const c={...base,...homeEvidence[lang],...visualCopy[lang]};
   const canonical = identity.url + c.path;
   const schema = {
     '@context': 'https://schema.org', '@type': 'ProfilePage',
@@ -46,7 +47,7 @@ function render(lang, base) {
 <meta name="description" content="${esc(c.description)}">
 <meta name="author" content="Timothy Ivaikin">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#f5f7fa">
+<meta name="theme-color" content="#f2f4f6">
 <link rel="canonical" href="${canonical}">
 ${Object.entries(paths).map(([code,path]) => `<link rel="alternate" hreflang="${code}" href="${identity.url}${path}">`).join('\n')}
 <link rel="alternate" hreflang="x-default" href="${identity.url}/">
@@ -87,7 +88,7 @@ gtag('js', new Date());
 <a class="skip-link" href="#main">${esc(c.skip)}</a>
 <header class="site-header"><div class="wrap header-inner">
   <a class="wordmark" href="${c.path}" aria-label="${esc(c.name)}"><span aria-hidden="true">ti.</span></a>
-  <nav class="main-nav" aria-label="${esc(c.navLabel)}"><a href="#work">${esc(c.nav[0])}</a><a href="#ideas">${esc(c.nav[1])}</a><a href="#contact">${esc(c.nav[2])}</a></nav>
+  <nav class="main-nav" aria-label="${esc(c.navLabel)}"><a href="#work">${esc(c.nav[0])}</a><a href="#books">${esc(c.booksLabel)}</a><a href="#ideas">${esc(c.nav[1])}</a><a href="#contact">${esc(c.nav[2])}${arrow}</a></nav>
   <nav class="language-nav" aria-label="${esc(c.languageLabel)}">${Object.entries(paths).map(([code,path]) => `<a class="language-link" href="${path}" lang="${code}" hreflang="${code}" aria-label="${esc(locales[code].nativeName)}"${lang === code ? ' aria-current="page"' : ''}>${languageLabels[code]}</a>`).join('')}</nav>
 </div></header>
 <main id="main">
@@ -98,33 +99,26 @@ gtag('js', new Date());
       <p class="hero-heading">${esc(c.hero)}</p>
       <p class="hero-intro">${esc(c.intro)}</p>
       <div class="hero-actions"><a class="button primary" href="#contact">${esc(c.cta)}${arrow}</a><a class="button secondary" href="#work">${esc(c.secondaryCta)}</a></div>
-      <p class="hero-identity">${esc(c.identity)} <a href="${c.aboutPath}">${esc(c.aboutLabel)}${arrow}</a></p>
+      <p class="hero-identity"><a href="${c.aboutPath}">${esc(c.aboutLabel)}${arrow}</a></p>
     </div>
-    <figure class="hero-portrait"><img src="/assets/front/portrait.webp" width="900" height="1200" alt="${esc(c.portraitAlt)}" fetchpriority="high" decoding="async"><figcaption>${esc(c.portraitCaption)}</figcaption></figure>
+    <figure class="hero-portrait"><img src="/assets/front/portrait.webp" width="900" height="1200" alt="${esc(c.portraitAlt)}" fetchpriority="high" decoding="async"><figcaption><span class="portrait-mark" aria-hidden="true">ti.</span><span>${esc(c.portraitCaption)}</span></figcaption></figure>
   </div></section>
+  <div class="identity-strip"><div class="wrap"><p>${esc(c.identity)}</p><a href="#work" aria-label="${esc(c.secondaryCta)}"><span aria-hidden="true">↓</span></a></div></div>
   <section id="work" class="section work-section" aria-labelledby="work-title"><div class="wrap">
     <div class="section-heading"><p class="eyebrow">${esc(c.workEyebrow)}</p><h2 id="work-title">${esc(c.workTitle)}</h2><p class="section-intro">${esc(c.workIntro)}</p></div>
     <div class="work-grid">
-      <article class="work-card ecosystem"><p class="card-eyebrow">${esc(c.ecosystemCategory)}</p><h3>${esc(c.ecosystemTitle)}</h3><p>${esc(c.ecosystemBody)}</p><ul class="tags">${c.ecosystemExamples.map(s => `<li>${esc(s)}</li>`).join('')}</ul><a class="text-link" href="https://edgeivaikin.com/">${esc(c.ecosystemLink)}${arrow}</a><a class="text-link" href="${esc(c.portfolioUrl)}">${esc(c.portfolioLink)}${arrow}</a></article>
-      <article class="work-card focus"><p class="card-eyebrow">${esc(c.focusCategory)}</p><h3>${esc(c.focusTitle)}</h3><p>${esc(c.focusBody)}</p><ul class="tags">${c.focusExamples.map(s => `<li>${esc(s)}</li>`).join('')}</ul><a class="text-link" href="https://landing.edgefocus.ru/">${esc(c.focusLink)}${arrow}</a></article>
+      <article class="work-card ecosystem"><div class="work-art systems-art" aria-hidden="true"><img src="/assets/front/systems.webp" width="1536" height="1024" loading="lazy" decoding="async" alt=""></div><div class="work-content"><p class="card-eyebrow">${esc(c.ecosystemCategory)}</p><h3>${esc(c.ecosystemTitle)}</h3><p>${esc(c.ecosystemBody)}</p><ul class="tags">${c.ecosystemExamples.map(s => `<li>${esc(s)}</li>`).join('')}</ul><div class="work-links"><a class="text-link" href="https://edgeivaikin.com/">${esc(c.ecosystemLink)}${arrow}</a><a class="text-link" href="${esc(c.portfolioUrl)}">${esc(c.portfolioLink)}${arrow}</a></div></div></article>
+      <article class="work-card focus"><div class="work-art focus-art" aria-hidden="true"><div class="focus-orbit orbit-one"></div><div class="focus-orbit orbit-two"></div><div class="focus-orbit orbit-three"></div><span class="focus-core"><img src="/assets/front/edge-logo.svg" width="250" height="240" alt="" loading="lazy" decoding="async"></span><span class="orbit-point point-one"></span><span class="orbit-point point-two"></span></div><div class="work-content"><p class="card-eyebrow">${esc(c.focusCategory)}</p><h3>${esc(c.focusTitle)}</h3><p>${esc(c.focusBody)}</p><ul class="tags">${c.focusExamples.map(s => `<li>${esc(s)}</li>`).join('')}</ul><a class="text-link" href="https://landing.edgefocus.ru/">${esc(c.focusLink)}${arrow}</a></div></article>
     </div>
-    <div class="case-examples" aria-labelledby="case-examples-title"><h3 id="case-examples-title">${esc(c.casesTitle)}</h3><p class="case-examples-intro">${esc(c.casesIntro)}</p><div class="case-example-grid">${c.cases.map(item=>`<article class="case-example"><p class="case-period">${esc(item.period||item.entity)}</p><h4>${esc(item.title)}</h4><p class="case-role">${esc(item.entity)} · ${esc(item.role)}</p><dl>${['situation','contribution','result'].map((key,i)=>`<div><dt>${esc(c.caseLabels[i])}</dt><dd>${esc(item[key])}</dd></div>`).join('')}</dl><div class="case-links"><a class="text-link" href="${item.details}">${esc(c.caseDetails)}${arrow}</a><a class="case-proof" href="${item.proof}">${esc(item.proofLabel)}${arrow}</a></div></article>`).join('')}</div></div>
+    <div class="case-examples" aria-labelledby="case-examples-title"><div class="case-heading"><h3 id="case-examples-title">${esc(c.casesTitle)}</h3><p class="case-examples-intro">${esc(c.casesIntro)}</p></div><div class="case-example-grid">${c.cases.map(item=>`<article class="case-example"><div class="case-title"><p class="case-period">${esc(item.period||item.entity)}</p><h4>${esc(item.title)}</h4><p class="case-role">${esc(item.entity)} · ${esc(item.role)}</p></div><div class="case-body"><p class="case-situation">${esc(item.situation)}</p><details class="case-detail"><summary>${esc(c.caseDetails)}</summary><dl>${['contribution','result'].map((key,i)=>`<div><dt>${esc(c.caseLabels[i+1])}</dt><dd>${esc(item[key])}</dd></div>`).join('')}</dl></details><div class="case-links"><a class="text-link" href="${item.details}">${esc(c.fullCase)}${arrow}</a><a class="case-proof" href="${item.proof}">${esc(item.proofLabel)}${arrow}</a></div></div></article>`).join('')}</div></div>
   </div></section>
+  <section id="books" class="section books-section" aria-labelledby="books-title"><div class="wrap"><div class="books-heading"><div><p class="eyebrow">${esc(c.booksLabel)}</p><h2 id="books-title">${esc(c.booksTitle)}</h2></div><p>${esc(c.booksIntro)}</p></div><div class="books-list">${renderBookCards(lang,arrow)}</div><div class="books-footer"><a class="text-link" href="https://ivaikin.medium.com/">${esc(c.writingLink)}${arrow}</a>${recognitionLocales[lang] ? `<a class="text-link" href="${recognitionPaths[lang]}">${esc(recognitionLocales[lang].link)}${arrow}</a>` : ''}</div></div></section>
+  <section id="ideas" class="section ideas-section" aria-labelledby="ideas-title"><div class="wrap"><div class="section-heading"><p class="eyebrow">${esc(c.ideasEyebrow)}</p><h2 id="ideas-title">${esc(c.ideasTitle)}</h2></div><article class="interview-card"><a href="${c.interviewPath}" class="interview-image" aria-label="${esc(c.interviewTitle)}"><img src="/assets/interviews/tai-chi-business/B-red.jpg" width="1672" height="941" loading="lazy" decoding="async" alt=""><span class="interview-open" aria-hidden="true">${arrow}</span></a><div class="interview-copy"><p class="card-eyebrow">${esc(c.interviewTag)}</p><h3><a href="${c.interviewPath}">${esc(c.interviewTitle)}</a></h3><p>${esc(c.interviewBody)}</p><p class="meta">${esc(c.interviewMeta)}</p><a class="text-link" href="${c.interviewPath}">${esc(c.interviewLink)}${arrow}</a></div></article><div class="ideas-footer"><a class="text-link" href="${lang === 'en' ? '/press/' : `/${lang}/press/`}">${esc(c.pressLabel)}${arrow}</a>${lang === 'ru' ? '<a class="text-link" href="/ru/blog/">Блог: AI и автоматизация предприятий ↗</a>' : ''}</div></div></section>
+  <section class="section approach-section" aria-labelledby="approach-title"><div class="wrap"><div class="approach-heading"><p class="eyebrow">${esc(c.methodEyebrow)}</p><h2 id="approach-title">${esc(c.methodTitle)}</h2></div><div class="approach-list">${c.methods.map(([title,body],i) => `<article class="approach-item"><span class="method-shape shape-${i}" aria-hidden="true"></span><h3>${esc(title)}</h3><p>${esc(body)}</p></article>`).join('')}</div></div></section>
   <section id="testimonials" class="section proof-section" aria-labelledby="proof-title"><div class="wrap">
     <div class="proof-heading"><h2 id="proof-title">${esc(c.proofTitle)}</h2><p class="proof-intro">${esc(c.proofNote)}</p></div>
     <div class="proof-grid">${recommendations.map((r,i) => `<figure class="recommendation"><blockquote lang="${lang}" cite="${esc(recommendationSource)}"><p>${esc(lang === 'en' ? r.quote : c.recommendationTranslations[i])}</p></blockquote><figcaption><strong>${esc(r.name)}</strong><p class="recommendation-context">${esc(c.recommendationContexts[i])}</p><time datetime="${r.date}">${new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(new Date(r.date))}</time></figcaption>${lang === 'en' ? '' : `<details class="quote-original"><summary>${esc(c.proofOriginal)}</summary><p lang="en">${esc(r.quote)}</p></details>`}</figure>`).join('')}</div>
     <div class="proof-footer"><a class="text-link" href="${esc(recommendationSource)}">${esc(c.proofLink)}${arrow}</a><p class="proof-access">${esc(c.proofAccess)}</p></div>
-  </div></section>
-  <section class="section approach-section" aria-labelledby="approach-title"><div class="wrap approach-grid">
-    <div class="approach-copy"><p class="eyebrow">${esc(c.methodEyebrow)}</p><h2 id="approach-title">${esc(c.methodTitle)}</h2><div class="approach-list">${c.methods.map(([title,body]) => `<article class="approach-item"><h3>${esc(title)}</h3><p>${esc(body)}</p></article>`).join('')}</div></div>
-    <div class="approach-visual" aria-hidden="true"><img src="/assets/front/systems.webp" width="1536" height="1024" loading="lazy" decoding="async" alt=""></div>
-  </div></section>
-  <section id="ideas" class="section ideas-section" aria-labelledby="ideas-title"><div class="wrap">
-    <div class="section-heading"><p class="eyebrow">${esc(c.ideasEyebrow)}</p><h2 id="ideas-title">${esc(c.ideasTitle)}</h2></div>
-    <div class="ideas-grid">
-      <article class="interview-card"><a href="${c.interviewPath}" class="interview-image" aria-label="${esc(c.interviewTitle)}"><img src="/assets/interviews/tai-chi-business/B-red.jpg" width="1672" height="941" loading="lazy" decoding="async" alt=""></a><div class="interview-copy"><p class="card-eyebrow">${esc(c.interviewTag)}</p><h3><a href="${c.interviewPath}">${esc(c.interviewTitle)}</a></h3><p>${esc(c.interviewBody)}</p><p class="meta">${esc(c.interviewMeta)}</p><a class="text-link" href="${c.interviewPath}">${esc(c.interviewLink)}${arrow}</a></div></article>
-      <div class="books-list"><p class="card-eyebrow">${esc(c.booksLabel)}</p>${renderBookCards(lang,arrow)}<a class="writing-link text-link" href="https://ivaikin.medium.com/">${esc(c.writingLink)}${arrow}</a>${recognitionLocales[lang] ? `<p class="writing-link"><a class="text-link" href="${recognitionPaths[lang]}">${esc(recognitionLocales[lang].link)}${arrow}</a></p>` : ''}</div>
-    </div>${lang === 'ru' ? '\n    <p class="writing-link"><a class="text-link" href="/ru/blog/">Блог: AI и автоматизация предприятий ↗</a></p>' : ''}
   </div></section>
   <section class="section faq-section" aria-labelledby="faq-title"><div class="wrap faq-layout"><h2 id="faq-title">${esc(c.faqTitle)}</h2><div class="faq-list">${c.faqs.map(([q,a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></div></section>
   <section id="contact" class="contact-section" aria-labelledby="contact-title"><div class="wrap contact-grid">
