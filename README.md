@@ -111,8 +111,6 @@ The article has visible author/date, self-canonical and Russian language metadat
 The four personal homepages now describe business needs, economics and processes before organizing the team and technology. This editorial clarification reuses the existing founder biography and publicly attributed delivery experience. It adds no numerical result, exclusive market position or performance guarantee; existing books, cases and contact intents remain in force.
 
 
-### Homepage visual refresh — 14 November 2026
+### Visual baseline restored — 14 November 2026
 
-`content/home-visual.mjs` supplies the localized section introductions for a four-language visual refresh. The homepage uses a large photographic portrait, two visual project features, collapsible case contributions/results, a dedicated book section with unchanged original covers, and a wider interview feature. Case sources, attribution, press/blog routes and contact measurement remain in force. The book catalogue/cover-title distinction remains explicit.
-
-The portrait, covers, interview artwork and conceptual systems illustration are reused unchanged from the existing public site. `assets/front/edge-logo.svg` is the existing public EdgeFocus landing-page brand mark, reused from `Ivajkin/edgefocus-landing` at `dbb156db0135be5b7209fa71b3cfb3481aecfa11`. The surrounding orbit composition is newly authored CSS decoration, not a product screenshot. The new layout supersedes the previous homepage composition; it does not replace the biography, case evidence, interview, recognition or book pages.
+The homepage returns to the morning composition and spacing from `eb5945d` (the same stylesheet as `129844e`). This removes the later decorative orbit, abstract method icons, tilted book mockups, oversized section headings and saturated contact block. The existing photographic portrait, original book covers, project evidence, localized founder introduction, blog and press pages remain. Future visual changes should be reviewed across the complete page at mobile and desktop widths against this baseline, not only as isolated section screenshots.
