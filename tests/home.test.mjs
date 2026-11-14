@@ -37,7 +37,7 @@ for (const [lang, path] of ROUTES) {
     assert.equal(schema.mainEntity?.['@id'], ORIGIN + '/#person');
     assert.equal(schema.mainEntity?.['@type'], 'Person');
     assert.ok(schema.mainEntity.sameAs.includes('https://t.me/timothyivaikin'));
-    if (lang === 'ru') assert.match(html, /Люди\. Технологии\. Работающие системы\./);
+    if (lang === 'ru') assert.match(html, /Бизнес\. Люди\. Работающие системы\./);
     if (lang === 'zh') assert.ok((html.match(/\p{Script=Han}/gu) ?? []).length > 100);
     assert.doesNotMatch(html, /<form\b|formspree\.io|ceo@edgeexperts\.co|t\.me\/ivaikin["/]/);
   });
