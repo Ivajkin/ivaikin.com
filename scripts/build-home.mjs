@@ -34,7 +34,7 @@ function render(lang, base) {
       name: identity.name, alternateName: identity.alternateName,
       url: identity.url + '/', image: identity.url + '/assets/front/portrait.webp',
       description: c.identity,
-      sameAs: [...identity.profiles.map(([,url]) => url), identity.telegram],
+      sameAs: [...identity.profiles.map(([,url]) => url), identity.telegram, 'https://cv.ivaikin.com/', 'https://board.ivaikin.com/'],
       hasCredential: identity.credentials,
     },
   };
@@ -134,7 +134,7 @@ gtag('js', new Date());
     <div class="contact-actions"><a class="button primary" href="${identity.telegram}">${esc(c.telegramLabel)}${arrow}</a><a class="email-link" href="mailto:${identity.email}" aria-label="${esc(c.emailLabel)}: ${identity.email}">${identity.email}</a><p>${esc(c.contactNote)}</p></div>
   </div></section>
 </main>
-<footer class="site-footer"><div class="wrap footer-inner"><div><a class="footer-brand" href="${c.path}">${esc(c.name)}</a><p class="footer-note">${esc(c.role)}</p></div><nav class="social-links" aria-label="${esc(c.profileLabel)}"><a href="${lang === 'en' ? '/press/' : `/${lang}/press/`}">${esc(({en:'Press & media',ru:'Для СМИ',es:'Prensa',zh:'媒体资料'})[lang])}</a>${identity.profiles.map(([label,url]) => `<a href="${url}" rel="me">${esc(label)}</a>`).join('')}</nav><a class="back-top" href="#top">${esc(c.backTop)}<span aria-hidden="true">↑</span></a></div></footer>
+<footer class="site-footer"><div class="wrap footer-inner"><div><a class="footer-brand" href="${c.path}">${esc(c.name)}</a><p class="footer-note">${esc(c.role)}</p></div><nav class="social-links" aria-label="${esc(c.profileLabel)}"><a href="${lang === 'ru' ? '/ru/credentials/' : '/credentials/'}">${esc(({en:'Credentials & IP',ru:'Патенты и награды',es:'Credenciales',zh:'资质与专利'})[lang])}</a><a href="${lang === 'en' ? '/press/' : `/${lang}/press/`}">${esc(({en:'Press & media',ru:'Для СМИ',es:'Prensa',zh:'媒体资料'})[lang])}</a><a href="https://cv.ivaikin.com/" rel="me">${esc(({en:'CV & Speaker Kit',ru:'CV и спикер-кит',es:'CV y Speaker Kit',zh:'履历与演讲'})[lang])}</a><a href="https://board.ivaikin.com/" rel="me">${esc(({en:'Board Profile',ru:'Совет директоров',es:'Consejo',zh:'董事会顾问'})[lang])}</a>${identity.profiles.map(([label,url]) => `<a href="${url}" rel="me">${esc(label)}</a>`).join('')}</nav><a class="back-top" href="#top">${esc(c.backTop)}<span aria-hidden="true">↑</span></a></div></footer>
 </body>
 </html>
 `;

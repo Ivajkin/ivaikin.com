@@ -31,7 +31,7 @@ function render(lang, c) {
       name: identity.name, alternateName: identity.alternateName,
       url: identity.url + '/', image: identity.url + '/assets/home/timothy-ivaikin.jpg',
       description: c.identity,
-      sameAs: [...identity.profiles.map(([,url]) => url), identity.telegram],
+      sameAs: [...identity.profiles.map(([,url]) => url), identity.telegram, 'https://cv.ivaikin.com/', 'https://board.ivaikin.com/'],
       hasCredential: identity.credentials,
     },
   };
@@ -124,7 +124,7 @@ ${Object.values(locales).filter(l => l.locale !== c.locale).map(l => `<meta prop
   <section class="faq wrap" aria-labelledby="faq-title"><h2 id="faq-title">${esc(c.faqTitle)}</h2><div>${faqRows}</div></section>
   <section id="contact" class="contact" aria-labelledby="contact-title"><div class="wrap contact-inner"><div><p class="eyebrow">${esc(c.contactEyebrow)}</p><h2 id="contact-title">${esc(c.contactTitle)}</h2><p class="contact-body">${esc(c.contactBody)}</p></div><div class="contact-actions"><a class="button light" href="${identity.telegram}">${esc(c.telegramLabel)}${arrow}</a><a class="email-link" href="mailto:${identity.email}">${identity.email}</a><p>${esc(c.contactNote)}</p></div></div></section>
 </main>
-<footer class="footer wrap"><div><a class="footer-name" href="${c.path}">${esc(c.name)}</a><p>${esc(c.footerNote)}</p></div><nav aria-label="${esc(c.name)} — profiles">${identity.profiles.map(([label,url]) => `<a href="${url}" rel="me">${esc(label)}</a>`).join('')}</nav><a class="back-top" href="#top">${esc(c.backTop)}<span aria-hidden="true">↑</span></a></footer>
+<footer class="footer wrap"><div><a class="footer-name" href="${c.path}">${esc(c.name)}</a><p>${esc(c.footerNote)}</p></div><nav aria-label="${esc(c.name)} — profiles"><a href="${lang === 'ru' ? '/ru/credentials/' : '/credentials/'}">${esc(({en:'Credentials & IP',ru:'Патенты и награды',es:'Credenciales',zh:'资质与专利'})[lang])}</a><a href="${lang === 'ru' ? '/ru/press/gsea-russia-2025-jury/' : '/press/gsea-russia-2025-jury/'}">${esc(({en:'GSEA 2025 Jury',ru:'Жюри GSEA 2025',es:'Jurado GSEA 2025',zh:'GSEA 2025 评委'})[lang])}</a><a href="https://cv.ivaikin.com/" rel="me">CV &amp; Speaker Kit</a><a href="https://board.ivaikin.com/" rel="me">Board Profile</a>${identity.profiles.map(([label,url]) => `<a href="${url}" rel="me">${esc(label)}</a>`).join('')}</nav><a class="back-top" href="#top">${esc(c.backTop)}<span aria-hidden="true">↑</span></a></footer>
 </body>
 </html>
 `;

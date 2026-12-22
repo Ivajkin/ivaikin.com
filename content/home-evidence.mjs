@@ -15,7 +15,14 @@ const copy={
     ],
     proofAccess:'LinkedIn may require sign-in and limit visibility by account. Excerpts and working context are available here.',
     projectEvidence:'Project evidence',
-    projectEvidenceLabels:['Discover Culture · cultural event ticketing','SM2 · commercial property search'],
+    projectEvidenceLabels:[
+      'Discover Culture · cultural event ticketing',
+      'SM2 · commercial property search',
+      'Verified Credentials & 3 Software IP',
+      'GSEA Russia 2025 VIP Jury',
+      'Executive Bio & Speaker Kit',
+      'Board Advisor Profile',
+    ],
     recommendationContexts:['Colleagues on different teams. Oleg describes planning under changing priorities and coordinating globally distributed teams.','Worked on the same team. Mark describes working with Timothy as CTO on a government project in the MENA region.'],
     recommendationTranslations:['When shifting priorities and tight timelines might derail a project, Timothy is already anticipating scenarios, orchestrating globally distributed teams…','Under his leadership, we built a high-performing team entirely from scratch and delivered innovative solutions on tight deadlines.'],
     contactNextTitle:'After your message',contactNext:'We start by clarifying your situation and the result you need. If the project is a fit, we discuss the first stage, its scope and terms before work begins. For a partnership or invitation, we agree the purpose and format.',
@@ -29,7 +36,14 @@ const copy={
     ],
     proofAccess:'LinkedIn может потребовать вход и ограничить видимость в зависимости от аккаунта. Фрагменты и контекст совместной работы доступны здесь.',
     projectEvidence:'Кейсы с источниками',
-    projectEvidenceLabels:['Discover Culture · билеты на культурные события','SM2 · поиск коммерческой недвижимости'],
+    projectEvidenceLabels:[
+      'Discover Culture · билеты на культурные события',
+      'SM2 · поиск коммерческой недвижимости',
+      'Патенты, награды и дипломы',
+      'VIP-жюри GSEA Russia 2025',
+      'Executive Bio и спикер-кит',
+      'Профиль в совет директоров',
+    ],
     recommendationContexts:['Работали в разных командах. Олег описывает планирование при смене приоритетов и координацию распределённых команд.','Работали в одной команде. Марк описывает совместную работу с Тимофеем как CTO на государственном проекте в регионе MENA.'],
     recommendationTranslations:['Когда смена приоритетов и сжатые сроки могут сорвать проект, Тимофей уже просчитывает сценарии и координирует распределённые по миру команды…','Под его руководством мы с нуля создали высокоэффективную команду и реализовали инновационные решения в сжатые сроки.'],
     contactNextTitle:'После вашего сообщения',contactNext:'Сначала уточним вашу ситуацию и нужный результат. Если задача подходит, обсудим первый этап, его объём и условия до начала работы. Для партнёрства или приглашения — согласуем цель и формат.',
@@ -43,7 +57,14 @@ const copy={
     ],
     proofAccess:'LinkedIn puede exigir iniciar sesión y limitar la visibilidad según la cuenta. Los extractos y el contexto de colaboración se pueden leer aquí.',
     projectEvidence:'Casos con fuentes',
-    projectEvidenceLabels:['Discover Culture · entradas para eventos culturales','SM2 · búsqueda de inmuebles comerciales'],
+    projectEvidenceLabels:[
+      'Discover Culture · entradas para eventos culturales',
+      'SM2 · búsqueda de inmuebles comerciales',
+      'Credenciales, 3 patentes y premios',
+      'Jurado VIP GSEA Russia 2025',
+      'Bio ejecutiva y Speaker Kit',
+      'Perfil de consejero',
+    ],
     recommendationContexts:['Colegas de equipos distintos. Oleg describe la planificación ante cambios de prioridades y la coordinación de equipos distribuidos por el mundo.','Trabajaron en el mismo equipo. Mark describe su colaboración con Timothy como CTO en un proyecto gubernamental de la región MENA.'],
     recommendationTranslations:['Cuando los cambios de prioridades y los plazos ajustados podrían desviar un proyecto, Timothy ya está anticipando escenarios y coordinando equipos distribuidos por el mundo…','Bajo su dirección, creamos desde cero un equipo de alto rendimiento y entregamos soluciones innovadoras en plazos ajustados.'],
     contactNextTitle:'Después de tu mensaje',contactNext:'Primero aclaramos tu situación y el resultado que necesitas. Si el proyecto encaja, acordamos la primera etapa, su alcance y sus condiciones antes de empezar. Para colaboraciones o invitaciones, concretamos el propósito y el formato.',
@@ -57,7 +78,14 @@ const copy={
     ],
     proofAccess:'LinkedIn 可能要求登录，并根据账号限制可见范围。此处可直接阅读推荐节选与合作背景。',
     projectEvidence:'项目案例及来源',
-    projectEvidenceLabels:['Discover Culture · 文化活动票务','SM2 · 商业地产搜索'],
+    projectEvidenceLabels:[
+      'Discover Culture · 文化活动票务',
+      'SM2 · 商业地产搜索',
+      '资质、3项软件专利与奖项',
+      'GSEA Russia 2025 VIP 评委',
+      '高管履历与演讲者资料',
+      '董事会顾问档案',
+    ],
     recommendationContexts:['曾在不同团队共事。Oleg 描述了面对优先级变化时的规划，以及对全球分布式团队的协调。','曾在同一团队共事。Mark 描述了与担任 CTO 的 Timothy 在中东及北非地区政府项目中的合作。'],
     recommendationTranslations:['当优先级变化和紧迫期限可能使项目偏离轨道时，Timothy 已在预判不同情境并协调分布于全球的团队……','在他的领导下，我们从零组建了高绩效团队，并在紧迫的期限内交付了创新解决方案。'],
     contactNextTitle:'收到消息后',contactNext:'首先了解您的具体情况与期望结果。如果项目适合合作，再讨论第一阶段的范围和条件，然后开始工作。对于合作提议或活动邀请，先明确目的和形式。',
@@ -66,9 +94,16 @@ const copy={
 
 export const homeEvidence=Object.fromEntries(Object.entries(copy).map(([lang,c])=>{
   const portfolio=`https://edgeivaikin.com/${lang==='ru'?'ru/':''}cases/#`;
+  const extraUrls=[
+    lang==='ru'?'/ru/credentials/':'/credentials/',
+    lang==='ru'?'/ru/press/gsea-russia-2025-jury/':'/press/gsea-russia-2025-jury/',
+    'https://cv.ivaikin.com/',
+    'https://board.ivaikin.com/',
+  ];
+  const allUrls=[portfolio+'discover-culture',portfolio+'sm2',...extraUrls];
   return [lang,{
     ...c,
     cases:c.cases.map((item,i)=>({...item,...sources[item.id],proofLabel:c.caseProof[i],details:portfolio+item.id})),
-    projectEvidenceLinks:['discover-culture','sm2'].map((id,i)=>({url:portfolio+id,label:c.projectEvidenceLabels[i]})),
+    projectEvidenceLinks:allUrls.map((url,i)=>({url,label:c.projectEvidenceLabels[i]})),
   }];
 }));
