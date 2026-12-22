@@ -20,15 +20,21 @@ The primary invitation is a project discussion. Interviews, speaking invitations
 - [Press and media (RU)](https://ivaikin.com/ru/press/)
 - [GSEA Russia 2025 VIP Jury press release (EN)](https://ivaikin.com/press/gsea-russia-2025-jury/)
 - [GSEA Russia 2025 VIP Jury press release (RU)](https://ivaikin.com/ru/press/gsea-russia-2025-jury/)
+- [Verified Credentials, Software IP & Awards (EN)](https://ivaikin.com/credentials/): 14 original scans (3 Rospatent software registrations, federal scholarship & R&D grants, HBS Online CORe, MSc with Honors, endorsements)
+- [Verified Credentials, Software IP & Awards (RU)](https://ivaikin.com/ru/credentials/)
 
 ## Related
 
+- [Executive CV & Keynote Speaker Media Kit](https://cv.ivaikin.com/): full career timeline, GSEA 2025 stage video and keynote booking terms
+- [Board Advisor & Technology Governance Profile](https://board.ivaikin.com/): technology committee governance and enterprise cases
 - [Edge Ecosystem](https://edgeivaikin.com/): the company that builds CRM, internal portals and integrations
 - [Edge Ecosystem llms.txt](https://edgeivaikin.com/llms.txt)
 
 ## Facts that can be quoted
 
 - Global Student Entrepreneur Awards (GSEA Russia) 2025 National Finals (5 February 2025, Grafit Hall, Moscow): Timothy served on the VIP Jury alongside Oskar Hartmann and other founders/investors, evaluating 35+ student startup finalists across 11 tracks and presenting the Global Startup award on stage.
+- Registered Software IP & Federal Awards: 3 Rospatent software registrations (No. 2012614073, No. 2015611343 sole author, No. 2015611430 sole author), Government of RF Scholarship (Order No. 874, sole recipient at Pacific National University), FASIE UMNIK federal R&D grant winner, 2x Young Entrepreneur of Russia 2nd Place Laureate (2014 & 2015), Harvard Business School Online HBX CORe (17 September 2018), MSc in Software Engineering with Honors (30 June 2014), single-author peer-reviewed paper (ISSN 2079-8490).
+- Global Mobility & Endorsements: Previously approved by USCIS for US H-1B specialty occupation (2021-2024, clean record); executive appraisals on file from Stephen Inscoe (CIO SM2 LLC, now CEO Jump - 13/15 Outstanding) and Mikhail Chernyshev (Marketing Director, Dodo Franchise - 12/15 Outstanding, confirming contribution to Dodo Pizza US ordering website launch).
 - Discover Culture (2023-2024), a platform to discover cultural events and book tickets in Saudi Arabia: Timothy took part as technical lead; the Ministry of Culture announced its beta launch on 23 November 2023 (Saudi Press Agency).
 - EdgeFocus is a working product for notes, goals, projects and actions, created with the Edge team.
 - Anything not listed here is not a claim of this site.

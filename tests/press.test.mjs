@@ -70,3 +70,19 @@ test('GSEA Russia 2025 VIP Jury release and blog post publish clean video, photo
  assert.doesNotMatch(blog,banned);
  assert.doesNotMatch(index,banned);
 });
+test('Credentials archive (EN and RU) publishes all 14 verified scans without private PII or USCIS receipt numbers',async()=>{
+ const forbidden=/LIN2126751621|102724 0399369|657-37-30|777-52-12|996-66-66|500-10-60|06\/07\/1991|Леонтьев|edgefocus\.ru\/tasks\//;
+ for(const path of ['credentials/index.html','ru/credentials/index.html']){
+  const html=await read(path);
+  for(const img of [
+   'rospatent-2012-2012614073.webp','rospatent-2015-2015611343-protm-uvk.webp','rospatent-2015-2015611430-skr.webp',
+   'gov-scholarship-order-874-2012.webp','umnik-2014-diploma.webp','young-entrepreneur-2014.webp',
+   'young-entrepreneur-2015.webp','presidential-program-host-2014.webp','dvgups-2012-first-degree.webp',
+   'togu-best-student-2012.webp','bit-2012-finalist.webp','hbs-online-core-2018.webp',
+   'msc-honors-diploma-2014.webp','paper-2013-nodejs-pnu.webp'
+  ])assert.ok(html.includes(`/assets/credentials/${img}`),`${path} missing ${img}`);
+  assert.doesNotMatch(html,forbidden,`${path} leaked private identifier`);
+ }
+ const ru=await read('ru/credentials/index.html');
+ assert.doesNotMatch(ru,/спикер|выступил|эксперт|Прогресс|SFIT|[ёЁ—–]/);
+});
