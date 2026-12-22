@@ -11,12 +11,15 @@ The primary invitation is a project discussion. Interviews, speaking invitations
 - [About (EN)](https://ivaikin.com/about/): profile of the founder of Edge Ecosystem and EdgeFocus
 - [About (RU)](https://ivaikin.com/ru/about/)
 - [Blog (RU)](https://ivaikin.com/ru/blog/): articles on AI, enterprise automation, business processes and digital products
+- [GSEA Russia 2025 VIP Jury criteria (RU)](https://ivaikin.com/ru/blog/gsea-russia-2025-jury/): 5 criteria of a globally scalable startup from judging 35+ finalists
 - [AI for industry and banks (RU)](https://ivaikin.com/ru/blog/ai-enterprise-projects/): how to take an AI project to implementation
 - [Interview: teams, systems and tai chi (EN)](https://ivaikin.com/en/interviews/tai-chi-business/)
 - [Good Results (book)](https://ivaikin.com/books/good-results/): a practical system for goals, attention and everyday action
 - [Shattering Limits (book)](https://ivaikin.com/books/shattering-limits/): personal values, motivation, focus and communication
 - [Press and media (EN)](https://ivaikin.com/press/)
 - [Press and media (RU)](https://ivaikin.com/ru/press/)
+- [GSEA Russia 2025 VIP Jury press release (EN)](https://ivaikin.com/press/gsea-russia-2025-jury/)
+- [GSEA Russia 2025 VIP Jury press release (RU)](https://ivaikin.com/ru/press/gsea-russia-2025-jury/)
 
 ## Related
 
@@ -25,6 +28,7 @@ The primary invitation is a project discussion. Interviews, speaking invitations
 
 ## Facts that can be quoted
 
+- Global Student Entrepreneur Awards (GSEA Russia) 2025 National Finals (5 February 2025, Grafit Hall, Moscow): Timothy served on the VIP Jury alongside Oskar Hartmann and other founders/investors, evaluating 35+ student startup finalists across 11 tracks and presenting the Global Startup award on stage.
 - Discover Culture (2023-2024), a platform to discover cultural events and book tickets in Saudi Arabia: Timothy took part as technical lead; the Ministry of Culture announced its beta launch on 23 November 2023 (Saudi Press Agency).
 - EdgeFocus is a working product for notes, goals, projects and actions, created with the Edge team.
 - Anything not listed here is not a claim of this site.
