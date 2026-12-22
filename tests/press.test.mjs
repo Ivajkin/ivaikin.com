@@ -86,3 +86,14 @@ test('Credentials archive (EN and RU) publishes all 14 verified scans without pr
  const ru=await read('ru/credentials/index.html');
  assert.doesNotMatch(ru,/спикер|выступил|эксперт|Прогресс|SFIT|[ёЁ—–]/);
 });
+test('AI discovery (robots.txt, llms-full.txt) and IndexNow verification key are published cleanly',async()=>{
+ const robots=await read('robots.txt');
+ for(const bot of ['OAI-SearchBot','ChatGPT-User','PerplexityBot','Claude-SearchBot','Googlebot','Bingbot','Yandex'])assert.ok(robots.includes(`User-agent: ${bot}`),`robots missing ${bot}`);
+ const full=await read('llms-full.txt');
+ assert.match(full,/^# Timothy Ivaikin/);
+ assert.ok(full.includes('https://ivaikin.com/credentials/'));
+ assert.ok(full.includes('https://ivaikin.com/press/gsea-russia-2025-jury/'));
+ assert.doesNotMatch(full,/LIN2126751621|102724 0399369|657-37-30|777-52-12|996-66-66|500-10-60|06\/07\/1991|SFIT/);
+ const key=await read('e7a4c9f12b8d4036a5f0c812e4b7d931.txt');
+ assert.equal(key.trim(),'e7a4c9f12b8d4036a5f0c812e4b7d931');
+});
