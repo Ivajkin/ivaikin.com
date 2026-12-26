@@ -86,7 +86,7 @@ test('homepage build is repeatable and retains the profile and interview pages',
       for (const path of preserved) assert.equal(readFileSync(resolve(target, path), 'utf8'), read(path));
       const locations = [...readFileSync(resolve(target, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(x => x[1]).filter(u => !u.includes("/ladder/"));
       assert.equal(new Set(locations).size, locations.length, 'Repeat builds duplicate canonical URLs');
-      assert.equal(locations.length, 34);
+      assert.equal(locations.length, 35);
       for (const route of ['/credentials/', '/ru/credentials/', '/ru/blog/', '/ru/blog/gsea-russia-2025-jury/', '/ru/blog/ai-enterprise-projects/', '/ru/blog/antikrizis-produkt-2026/']) assert.ok(locations.includes(ORIGIN + route));
       for (const [, path] of ROUTES) assert.ok(locations.includes(ORIGIN + path));
     }

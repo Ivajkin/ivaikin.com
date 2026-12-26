@@ -87,7 +87,7 @@ test('full build keeps recognition URLs unique, reciprocal and reproducible whil
       const sitemap = readFileSync(resolve(target, 'sitemap.xml'), 'utf8');
       const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]).filter(u => !u.includes("/ladder/"));
       assert.equal(new Set(locations).size, locations.length);
-      assert.equal(locations.length, 34);
+      assert.equal(locations.length, 35);
       for (const route of ['/credentials/', '/ru/credentials/', '/ru/blog/', '/ru/blog/gsea-russia-2025-jury/', '/ru/blog/ai-enterprise-projects/', '/ru/blog/antikrizis-produkt-2026/']) assert.ok(locations.includes(ORIGIN + route));
       for (const route of Object.values(routes)) {
         assert.ok(!locations.includes(ORIGIN + route), 'Recognition pages are not listed for search');
