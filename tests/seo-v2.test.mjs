@@ -65,7 +65,7 @@ test('seo v2: answer blocks on 2,3,4,6; share on 6 with utm; hero and sticky CTA
 
 test('seo v2: GA4 page_location keeps only safe utm keys, never other query values', () => {
   const html = read(path('en', 1));
-  const snippet = html.match(/var loc = [\s\S]*?gtag\('config', 'G-2Z5VJ13B20', \{page_location: loc[^)]*\);/)[0];
+  const snippet = html.match(/var loc = [\s\S]*?gtag\('config', 'G-7PL73GGY1E', \{page_location: loc[^)]*\);/)[0];
   // evaluate with a capturing gtag
   const loc = (search) => {
     const out = {};

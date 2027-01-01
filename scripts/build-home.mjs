@@ -71,7 +71,7 @@ ${Object.values(locales).filter(l => l.locale !== c.locale).map(l => `<meta prop
 <link rel="preload" href="/assets/home/fonts/manrope-bold.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="${assetUrls['home.css']}">
 <script src="${assetUrls['home.js']}" defer></script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-2Z5VJ13B20"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7PL73GGY1E"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
@@ -79,11 +79,11 @@ gtag('js', new Date());
 (() => {
   const location = new URL(window.location.href);
   const languageReload = ['en', 'ru', 'es', 'zh'].includes(location.searchParams.get('lang'));
-  if (!languageReload) gtag('config', 'G-2Z5VJ13B20', {page_location: location.origin + location.pathname, allow_google_signals: false, send_page_view: true});
+  if (!languageReload) gtag('config', 'G-7PL73GGY1E', {page_location: location.origin + location.pathname, allow_google_signals: false, send_page_view: true});
 })();
 </script>
 <script type="application/ld+json">${JSON.stringify(schema).replaceAll('<', '\\u003c')}</script>
-<!-- Unified Analytics (GTM-WXMB3PPH -> GA4 + Yandex.Metrika 108284737, deferred) -->
+<!-- Unified Analytics (Yandex.Metrika 108284737 + PostHog EU (GA4 G-7PL73GGY1E loaded directly), deferred) -->
 <script>
 (function(){
   if (typeof window === 'undefined' || typeof document === 'undefined' || typeof window.addEventListener !== 'function') return;
@@ -91,10 +91,6 @@ gtag('js', new Date());
   var loaded = false;
   function loadAnalytics(){
     if (loaded) return; loaded = true;
-    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
-      var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
-      j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-WXMB3PPH');
     (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
       m[i].l=1*new Date();
       for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}

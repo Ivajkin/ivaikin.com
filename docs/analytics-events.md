@@ -1,4 +1,4 @@
-# GA4 events for contact actions (G-2Z5VJ13B20)
+# GA4 events for contact actions (G-7PL73GGY1E)
 
 Added by experiment E1 in `assets/front/home.js` (homepages `/`, `/ru/`, `/es/`, `/zh/`, the only pages that load GA4 with this script).
 Each event is sent with `gtag('event', <name>, {page_language, section})`. If `gtag` is missing or blocked, nothing happens. No markup or design change.

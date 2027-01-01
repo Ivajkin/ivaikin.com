@@ -36,7 +36,7 @@
     if (url.protocol === 'https:' || url.protocol === 'http:') referrer = url.origin + '/';
   } catch { /* No referrer is an ordinary direct visit. */ }
   const cleanLocation = location.origin + location.pathname;
-  const measurementId = 'G-2Z5VJ13B20';
+  const measurementId = 'G-7PL73GGY1E';
   window.dataLayer = window.dataLayer || [];
   const existingTag = typeof window.gtag === 'function';
   if (!existingTag) window.gtag = function () { window.dataLayer.push(arguments); };
@@ -80,17 +80,13 @@
   });
 })();
 
-// Unified Analytics (GTM-WXMB3PPH -> GA4 + Yandex.Metrika 108284737, deferred)
+// Unified Analytics (Yandex.Metrika 108284737 + PostHog EU (GA4 G-7PL73GGY1E loaded directly), deferred)
 (function(){
   if (typeof window === 'undefined' || typeof document === 'undefined' || typeof window.addEventListener !== 'function') return;
   if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.pathname.indexOf('/.staging/') === 0) return;
   var loaded = false;
   function loadUnified(){
     if (loaded) return; loaded = true;
-    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
-      var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
-      j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-WXMB3PPH');
     (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
       m[i].l=1*new Date();
       for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}

@@ -1,4 +1,4 @@
-# Hunt ladder funnel (GA4 G-2Z5VJ13B20)
+# Hunt ladder funnel (GA4 G-7PL73GGY1E)
 
 Added by S2 in `assets/front/home.js` (homepages `/`, `/ru/`, `/es/`, `/zh/`, the pages that load this script).
 It shows where visitors drop off on the way from the first visit to a direct contact.

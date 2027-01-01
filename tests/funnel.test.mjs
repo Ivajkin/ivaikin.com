@@ -62,7 +62,7 @@ test('funnel pages: 7 steps in EN and RU, noindex, canonical, GA4 loaded before 
     assert.match(html, [1, 4].includes(n) ? /<meta name="robots" content="index,follow">/ : /<meta name="robots" content="noindex">/, path);
     assert.ok(html.includes(`<link rel="canonical" href="https://ivaikin.com${hrefOf(lang, n)}">`), path);
     assert.ok(html.includes(`data-funnel-step="${n}"`) && html.includes('data-ladder-stage'), path);
-    const g = html.indexOf("gtag('config', 'G-2Z5VJ13B20'");
+    const g = html.indexOf("gtag('config', 'G-7PL73GGY1E'");
     const s = html.indexOf('/assets/front/funnel.js?v=');
     assert.ok(g > 0 && s > g, `${path}: gtag must be defined before funnel.js`);
     assert.ok(html.includes('function gtag(){dataLayer.push(arguments);}'), path);

@@ -1,4 +1,4 @@
-// Hunt ladder funnel PAGES for ivaikin.com (/ladder/N/ and /ru/ladder/N/, N = 1..7). GA4 (G-2Z5VJ13B20) through gtag.
+// Hunt ladder funnel PAGES for ivaikin.com (/ladder/N/ and /ru/ladder/N/, N = 1..7). GA4 (G-7PL73GGY1E) through gtag.
 // Same event ids as the homepage ladder in home.js (ladder_1_landing ... ladder_7_conversion, ladder_aux_*) plus the
 // cta_* contact events, but every event of these pages carries entry = "funnel_page" and funnel_step = N, so funnel-page
 // visitors are separable from existing-page traffic. Own sessionStorage key. gtag is defined in the page head (inline);

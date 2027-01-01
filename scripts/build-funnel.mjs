@@ -213,7 +213,7 @@ function jsonLd(lang, n, t, body, url, seoTitle, seoDesc) {
 
 const AB_SCRIPT = `<script>(function(){var v="${AB_FORCE}";try{if(!v){v=localStorage.getItem("${AB_KEY}");if(v!=="a"&&v!=="b"){v=Math.random()<.5?"a":"b";localStorage.setItem("${AB_KEY}",v)}}}catch(e){}v=v==="b"?"b":"a";window.edgeFunnelAB=v;if(v==="b")document.documentElement.className+=" fab-b"})()</script>`;
 
-const GTAG = `<script async src="https://www.googletagmanager.com/gtag/js?id=G-2Z5VJ13B20"></script>
+const GTAG = `<script async src="https://www.googletagmanager.com/gtag/js?id=G-7PL73GGY1E"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
@@ -221,7 +221,7 @@ gtag('js', new Date());
 var loc = window.location.origin + window.location.pathname, q = [];
 try { new URLSearchParams(window.location.search).forEach(function (v, k) { if (/^utm_(source|medium|campaign|content|term)$/.test(k) && /^[A-Za-z0-9_.\-]{1,64}$/.test(v)) q.push(k + '=' + v); }); } catch (e) {}
 if (q.length) loc += '?' + q.join('&');
-gtag('config', 'G-2Z5VJ13B20', {page_location: loc, allow_google_signals: false, send_page_view: true});
+gtag('config', 'G-7PL73GGY1E', {page_location: loc, allow_google_signals: false, send_page_view: true});
 </script>`;
 
 function render(lang, n) {
@@ -281,7 +281,7 @@ function render(lang, n) {
 ${AB_SCRIPT}
 ${jsonLd(lang, n, t, body, url, seoTitle, seoDesc)}
 ${GTAG}
-<!-- Unified Analytics (GTM-WXMB3PPH -> GA4 + Yandex.Metrika 108284737, deferred) -->
+<!-- Unified Analytics (Yandex.Metrika 108284737 + PostHog EU (GA4 G-7PL73GGY1E loaded directly), deferred) -->
 <script>
 (function(){
   if (typeof window === 'undefined' || typeof document === 'undefined' || typeof window.addEventListener !== 'function') return;
@@ -289,10 +289,6 @@ ${GTAG}
   var loaded = false;
   function loadAnalytics(){
     if (loaded) return; loaded = true;
-    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
-      var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
-      j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-WXMB3PPH');
     (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
       m[i].l=1*new Date();
       for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
