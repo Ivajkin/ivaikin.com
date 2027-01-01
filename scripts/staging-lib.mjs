@@ -20,7 +20,7 @@ export function transformHtml(source, prefix, release) {
   let html = source.replace(/<meta\b[^>]*\bname=["'](?:robots|referrer)["'][^>]*>\s*/gi, '');
   // Staged copies must not send analytics or form data to production services.
   html = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, script =>
-    /googletagmanager\.com|google-analytics\.com|\bgtag\s*\(|\bsrc=["'][^"']*analytics\.js/i.test(script) ? '' : script);
+    /googletagmanager\.com|google-analytics\.com|mc\.yandex\.ru|\bgtag\s*\(|\bym\s*\(|\bsrc=["'][^"']*analytics\.js/i.test(script) ? '' : script);
   html = html.replace(/<form\b[^>]*>/gi, tag => tag.replace(/\saction=(['"])[\s\S]*?\1/i, '')
     .replace(/>$/, ' action="#" data-staging-form="disabled">'));
   html = html.replace(/<button\b[^>]*type=["']submit["'][^>]*>/gi, tag => tag.replace(/>$/, ' disabled>'));

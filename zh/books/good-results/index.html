@@ -37,6 +37,34 @@
 <link rel="stylesheet" href="/assets/front/home.css?v=51dfa2a28e23">
 <link rel="stylesheet" href="/assets/books/books.css?v=a28b5c803adb">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Book","@id":"https://ivaikin.com/zh/books/good-results/#book","url":"https://ivaikin.com/zh/books/good-results/","name":"Good Results","description":"Good Results 汇集了记录未完成事项、选择有用行动和回顾进展的方法，将日常习惯与个人价值观、长期方向联系起来。它关注如何从纷杂的想法中选出当前行动，并通过持续回顾调整自己的做法。","inLanguage":"en","image":"https://ivaikin.com/assets/books/good-results.jpg","author":{"@type":"Person","@id":"https://ivaikin.com/#person","name":"Timothy Ivaikin","url":"https://ivaikin.com/"},"isbn":"9781795182980"}</script>
+<!-- Unified Analytics (GTM-WXMB3PPH -> GA4 + Yandex.Metrika 108284737, deferred) -->
+<script>
+(function(){
+  if (typeof window === 'undefined' || typeof document === 'undefined' || typeof window.addEventListener !== 'function') return;
+  if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.pathname.indexOf('/.staging/') === 0) return;
+  var loaded = false;
+  function loadAnalytics(){
+    if (loaded) return; loaded = true;
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+      var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+      j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WXMB3PPH');
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a);
+    })(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');
+    ym(108284737,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+  }
+  function schedule(){
+    if ('requestIdleCallback' in window) requestIdleCallback(loadAnalytics, {timeout: 3000});
+    else setTimeout(loadAnalytics, 800);
+  }
+  if (document.readyState === 'complete') schedule();
+  else window.addEventListener('load', schedule, {once: true});
+})();
+</script>
+<!-- /Unified Analytics -->
 </head>
 <body class="book-page" id="top">
 <a class="skip-link" href="#main">跳转到正文</a>

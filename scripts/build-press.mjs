@@ -14,7 +14,35 @@ function shell(lang,title,description,path,body,group=cfg.paths,article=false){
   if(article.video)schema.video={'@type':'VideoObject',name:title,description,thumbnailUrl:cfg.site+article.video.poster,contentUrl:cfg.site+article.video.src,uploadDate:article.publishedDate,duration:article.video.duration||'PT34S'};
  }
  const ogImg=article&&article.ogImage?`<meta property="og:image" content="${cfg.site}${article.ogImage}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${cfg.site}${article.ogImage}">`:'<meta name="twitter:card" content="summary">';
- return `<!doctype html>\n<html lang="${lang}"${lang==='ar'?' dir="rtl"':''}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${e(title)} | ${e(cfg.brand)}</title><meta name="description" content="${e(description)}"><meta name="robots" content="index,follow"><link rel="canonical" href="${cfg.site}${path}">${links(group)}<meta property="og:type" content="${article?'article':'website'}"><meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(description)}"><meta property="og:url" content="${cfg.site}${path}"><meta property="og:site_name" content="${e(cfg.brand)}">${ogImg}${cfg.styles.map(p=>`<link rel="stylesheet" href="${p}">`).join('')}<link rel="icon" href="${cfg.kind==='person'?'/favicon.svg':'/favicon.ico'}"><script type="application/ld+json">${JSON.stringify(schema).replaceAll('<','\\u003c')}</script></head><body class="${cfg.kind}"><a class="press-skip" href="#main">${lang==='ru'?'К содержанию':lang==='ar'?'إلى المحتوى':lang==='zh'?'跳至内容':lang==='es'?'Ir al contenido':'Skip to content'}</a><div class="press-wrap"><header class="press-header"><a class="press-brand" href="${home}">${cfg.logo?`<img src="${cfg.logo}" alt="${e(cfg.brand)}" width="130" height="30">`:e(cfg.brand)}</a><nav aria-label="${e(c.title)}"><a href="${home}">${e(c.home)}</a><a href="${cfg.paths[lang]}">${e(c.title)}</a></nav><nav class="langs" aria-label="Language">${Object.entries(group).map(([l,p])=>`<a href="${p}" lang="${l}" hreflang="${l}"${l===lang?' aria-current="page"':''}>${l.toUpperCase()}</a>`).join('')}</nav></header><main id="main">${body}</main><footer class="press-footer"><span>${e(cfg.brand)} · ${e(c.updated)}</span><a href="${cfg.kind==='person'?'https://edgeivaikin.com/'+(lang==='ru'?'ru/':'')+'press/':'https://ivaikin.com/'+(lang==='ru'?'ru/':'')+'press/'}">${e(c.company)}</a></footer></div></body></html>\n`;
+ return `<!doctype html>\n<html lang="${lang}"${lang==='ar'?' dir="rtl"':''}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${e(title)} | ${e(cfg.brand)}</title><meta name="description" content="${e(description)}"><meta name="robots" content="index,follow"><link rel="canonical" href="${cfg.site}${path}">${links(group)}<meta property="og:type" content="${article?'article':'website'}"><meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(description)}"><meta property="og:url" content="${cfg.site}${path}"><meta property="og:site_name" content="${e(cfg.brand)}">${ogImg}${cfg.styles.map(p=>`<link rel="stylesheet" href="${p}">`).join('')}<link rel="icon" href="${cfg.kind==='person'?'/favicon.svg':'/favicon.ico'}"><script type="application/ld+json">${JSON.stringify(schema).replaceAll('<','\\u003c')}</script><!-- Unified Analytics (GTM-WXMB3PPH -> GA4 + Yandex.Metrika 108284737, deferred) -->
+<script>
+(function(){
+  if (typeof window === 'undefined' || typeof document === 'undefined' || typeof window.addEventListener !== 'function') return;
+  if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.pathname.indexOf('/.staging/') === 0) return;
+  var loaded = false;
+  function loadAnalytics(){
+    if (loaded) return; loaded = true;
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+      var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+      j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WXMB3PPH');
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a);
+    })(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');
+    ym(108284737,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+  }
+  function schedule(){
+    if ('requestIdleCallback' in window) requestIdleCallback(loadAnalytics, {timeout: 3000});
+    else setTimeout(loadAnalytics, 800);
+  }
+  if (document.readyState === 'complete') schedule();
+  else window.addEventListener('load', schedule, {once: true});
+})();
+</script>
+<!-- /Unified Analytics -->
+</head><body class="${cfg.kind}"><a class="press-skip" href="#main">${lang==='ru'?'К содержанию':lang==='ar'?'إلى المحتوى':lang==='zh'?'跳至内容':lang==='es'?'Ir al contenido':'Skip to content'}</a><div class="press-wrap"><header class="press-header"><a class="press-brand" href="${home}">${cfg.logo?`<img src="${cfg.logo}" alt="${e(cfg.brand)}" width="130" height="30">`:e(cfg.brand)}</a><nav aria-label="${e(c.title)}"><a href="${home}">${e(c.home)}</a><a href="${cfg.paths[lang]}">${e(c.title)}</a></nav><nav class="langs" aria-label="Language">${Object.entries(group).map(([l,p])=>`<a href="${p}" lang="${l}" hreflang="${l}"${l===lang?' aria-current="page"':''}>${l.toUpperCase()}</a>`).join('')}</nav></header><main id="main">${body}</main><footer class="press-footer"><span>${e(cfg.brand)} · ${e(c.updated)}</span><a href="${cfg.kind==='person'?'https://edgeivaikin.com/'+(lang==='ru'?'ru/':'')+'press/':'https://ivaikin.com/'+(lang==='ru'?'ru/':'')+'press/'}">${e(c.company)}</a></footer></div></body></html>\n`;
 }
 const owned=[];const sitemapGroups=[cfg.paths];
 for(const [lang,c]of Object.entries(cfg.locales)){

@@ -48,6 +48,34 @@ gtag('js', new Date());
 })();
 </script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://ivaikin.com/ru/#profile","url":"https://ivaikin.com/ru/","name":"Тимофей Ивайкин — предприниматель, основатель и автор","description":"Тимофей Ивайкин, основатель Edge Ecosystem и создатель EdgeFocus вместе с командой. Соединяю программы, AI, инфраструктуру и людей для решения бизнес-задач.","inLanguage":"ru","mainEntity":{"@type":"Person","@id":"https://ivaikin.com/#person","name":"Timothy Ivaikin","alternateName":"Тимофей Ивайкин","url":"https://ivaikin.com/","image":"https://ivaikin.com/assets/front/portrait.webp","description":"Основатель Edge Ecosystem. Создатель EdgeFocus вместе с командой. Автор книг Good Results и Shattering Limits.","sameAs":["https://www.linkedin.com/in/timothyivaikin","https://www.youtube.com/@TimothyIvaikin","https://github.com/Ivajkin","https://ivaikin.medium.com/","https://t.me/timothyivaikin","https://cv.ivaikin.com/","https://board.ivaikin.com/"],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"CORe (Credential of Readiness)","description":"Harvard Business School Online (formerly HBX) program: Business Analytics, Economics for Managers, Financial Accounting. Grade: Pass.","credentialCategory":"certificate","dateCreated":"2018-09-17","recognizedBy":{"@type":"EducationalOrganization","name":"Harvard Business School Online","url":"https://online.hbs.edu/"}}]}}</script>
+<!-- Unified Analytics (GTM-WXMB3PPH -> GA4 + Yandex.Metrika 108284737, deferred) -->
+<script>
+(function(){
+  if (typeof window === 'undefined' || typeof document === 'undefined' || typeof window.addEventListener !== 'function') return;
+  if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.pathname.indexOf('/.staging/') === 0) return;
+  var loaded = false;
+  function loadAnalytics(){
+    if (loaded) return; loaded = true;
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+      var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+      j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WXMB3PPH');
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a);
+    })(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');
+    ym(108284737,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+  }
+  function schedule(){
+    if ('requestIdleCallback' in window) requestIdleCallback(loadAnalytics, {timeout: 3000});
+    else setTimeout(loadAnalytics, 800);
+  }
+  if (document.readyState === 'complete') schedule();
+  else window.addEventListener('load', schedule, {once: true});
+})();
+</script>
+<!-- /Unified Analytics -->
 </head>
 <body class="home-page">
 <a class="skip-link" href="#main">Перейти к содержанию</a>
