@@ -54,7 +54,7 @@ test('both interview pages initialize one sanitized page view in the existing st
     const result = visit(language);
     const configs = result.calls().filter(call => call[0] === 'config');
     assert.equal(configs.length, 1);
-    assert.equal(configs[0][1], 'G-2Z5VJ13B20');
+    assert.equal(configs[0][1], 'G-7PL73GGY1E');
     assert.equal(configs[0][2].send_page_view, true);
     assert.equal(configs[0][2].page_location, `https://ivaikin.com/${language}/interviews/tai-chi-business/`);
     assert.equal(configs[0][2].page_referrer, 'https://t.me/');
@@ -63,7 +63,7 @@ test('both interview pages initialize one sanitized page view in the existing st
     assert.equal(configs[0][2].campaign_source, 'telegram');
     assert.equal(configs[0][2].campaign_name, 'tai_chi_business');
     assert.equal(result.loaded.length, 1);
-    assert.equal(result.loaded[0].src, 'https://www.googletagmanager.com/gtag/js?id=G-2Z5VJ13B20');
+    assert.equal(result.loaded[0].src, 'https://www.googletagmanager.com/gtag/js?id=G-7PL73GGY1E');
   }
 });
 
@@ -74,7 +74,7 @@ test('a contact click is recorded once without claiming a lead or blocking navig
   assert.equal(events.length, 1);
   assert.equal(events[0][1], 'contact_click');
   assert.deepEqual(events[0][2], {
-    send_to: 'G-2Z5VJ13B20', channel: 'telegram', page_language: 'en',
+    send_to: 'G-7PL73GGY1E', channel: 'telegram', page_language: 'en',
     content_id: 'tai_chi_business', section: 'contact',
     page_location: 'https://ivaikin.com/en/interviews/tai-chi-business/',
     entry_source: 'telegram', entry_medium: 'social', entry_campaign: 'tai_chi_business', entry_content: 'announcement',

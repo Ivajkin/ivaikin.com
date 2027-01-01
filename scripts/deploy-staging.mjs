@@ -28,11 +28,7 @@ try {
   try {config=validateConfig(JSON.parse(await readFile(configPath,'utf8')));}
   catch(error) {throw new Error(`Configure .staging/config.json before deployment. ${error.message}`);}
   if(run('git',['status','--porcelain'])) throw new Error('Commit the scoped website changes before staging; deployment requires a clean tree.');
-  run(process.execPath,['scripts/build.mjs']);
-  run(process.execPath,['scripts/build-home.mjs']);
-  run(process.execPath,['scripts/build-recognition.mjs']);
-  run(process.execPath,['scripts/build-books.mjs']);
-  run(process.execPath,['scripts/build-press.mjs']);
+  run('npm',['run','build']);
   const tests=(await readdir(resolve(root,'tests'))).filter(p=>p.endsWith('.test.mjs')).map(p=>'tests/'+p);
   console.log(run(process.execPath,['--test',...tests]));
   if(run('git',['status','--porcelain'])) throw new Error('Build changed tracked output; commit generated pages before staging.');

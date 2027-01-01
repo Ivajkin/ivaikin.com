@@ -31,7 +31,8 @@ function render(lang, c) {
       name: identity.name, alternateName: identity.alternateName,
       url: identity.url + '/', image: identity.url + '/assets/home/timothy-ivaikin.jpg',
       description: c.identity,
-      sameAs: [...identity.profiles.map(([,url]) => url), identity.telegram],
+      sameAs: [...identity.profiles.map(([,url]) => url), identity.telegram, 'https://cv.ivaikin.com/', 'https://board.ivaikin.com/'],
+      hasCredential: identity.credentials,
     },
   };
   const langNav = links.map(([code,label]) => `<a href="${paths[code]}" lang="${code}" hreflang="${code}" aria-label="${esc(locales[code].nativeName)}"${lang === code ? ' aria-current="page"' : ''}>${label}</a>`).join('');
@@ -71,6 +72,36 @@ ${Object.values(locales).filter(l => l.locale !== c.locale).map(l => `<meta prop
 <link rel="stylesheet" href="/assets/home/home.css">
 <script src="/assets/home/home.js" defer></script>
 <script type="application/ld+json">${JSON.stringify(schema).replaceAll('<','\\u003c')}</script>
+<!-- Unified Analytics (GTM-WXMB3PPH -> GA4 + Yandex.Metrika 108284737, deferred) -->
+<script>
+(function(){
+  if (typeof window === 'undefined' || typeof document === 'undefined' || typeof window.addEventListener !== 'function') return;
+  if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.pathname.indexOf('/.staging/') === 0) return;
+  var loaded = false;
+  function loadAnalytics(){
+    if (loaded) return; loaded = true;
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+      var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+      j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WXMB3PPH');
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a);
+    })(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');
+    ym(108284737,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once unregister identify alias people.set people.set_once set_config reset opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init('phc_yamNjvPL6xs99uxuSIki6h463eiqlewsNoV5IeTRwAT',{api_host:'https://eu.i.posthog.com',person_profiles:'identified_only',capture_pageview:true,capture_pageleave:true,autocapture:true,disable_session_recording:true});
+  }
+  function schedule(){
+    if ('requestIdleCallback' in window) requestIdleCallback(loadAnalytics, {timeout: 3000});
+    else setTimeout(loadAnalytics, 800);
+  }
+  if (document.readyState === 'complete') schedule();
+  else window.addEventListener('load', schedule, {once: true});
+})();
+</script>
+<!-- /Unified Analytics -->
 </head>
 <body id="top">
 <a class="skip-link" href="#main">${esc(c.skip)}</a>
@@ -117,13 +148,13 @@ ${Object.values(locales).filter(l => l.locale !== c.locale).map(l => `<meta prop
   <section id="ideas" class="section ideas wrap" aria-labelledby="ideas-title"><div class="section-heading"><div><p class="eyebrow">${esc(c.ideasEyebrow)}</p><h2 id="ideas-title">${esc(c.ideasTitle)}</h2></div></div>
     <div class="ideas-grid">
       <article class="interview"><a href="${c.interviewPath}" class="interview-image" aria-label="${esc(c.interviewTitle)}"><img src="/assets/interviews/tai-chi-business/B-red.jpg" width="1536" height="1024" loading="lazy" alt=""></a><div class="interview-copy"><p class="eyebrow">${esc(c.interviewTag)}</p><h3><a href="${c.interviewPath}">${esc(c.interviewTitle)}</a></h3><p>${esc(c.interviewBody)}</p><p class="meta">${esc(c.interviewMeta)}</p><a class="text-link" href="${c.interviewPath}">${esc(c.interviewLink)}${arrow}</a></div></article>
-      <div class="books"><p class="eyebrow">${esc(c.booksLabel)}</p>${renderBookCards(lang,arrow)}<a class="writing-link text-link" href="https://ivaikin.medium.com/">${esc(c.writingLink)}${arrow}</a>${recognitionLocales[lang] ? `<p class="writing-link"><a class="text-link" href="${recognitionPaths[lang]}">${esc(recognitionLocales[lang].link)}${arrow}</a></p>` : ''}</div>
+      <div class="books"><p class="eyebrow">${esc(c.booksLabel)}</p>${renderBookCards(lang,arrow)}<a class="writing-link text-link" href="https://ivaikin.medium.com/">${esc(c.writingLink)}${arrow}</a></div>
     </div>
   </section>
   <section class="faq wrap" aria-labelledby="faq-title"><h2 id="faq-title">${esc(c.faqTitle)}</h2><div>${faqRows}</div></section>
   <section id="contact" class="contact" aria-labelledby="contact-title"><div class="wrap contact-inner"><div><p class="eyebrow">${esc(c.contactEyebrow)}</p><h2 id="contact-title">${esc(c.contactTitle)}</h2><p class="contact-body">${esc(c.contactBody)}</p></div><div class="contact-actions"><a class="button light" href="${identity.telegram}">${esc(c.telegramLabel)}${arrow}</a><a class="email-link" href="mailto:${identity.email}">${identity.email}</a><p>${esc(c.contactNote)}</p></div></div></section>
 </main>
-<footer class="footer wrap"><div><a class="footer-name" href="${c.path}">${esc(c.name)}</a><p>${esc(c.footerNote)}</p></div><nav aria-label="${esc(c.name)} — profiles">${identity.profiles.map(([label,url]) => `<a href="${url}" rel="me">${esc(label)}</a>`).join('')}</nav><a class="back-top" href="#top">${esc(c.backTop)}<span aria-hidden="true">↑</span></a></footer>
+<footer class="footer wrap"><div><a class="footer-name" href="${c.path}">${esc(c.name)}</a><p>${esc(c.footerNote)}</p></div><nav aria-label="${esc(c.name)} — profiles"><a href="${lang === 'ru' ? '/ru/credentials/' : '/credentials/'}">${esc(({en:'Credentials & IP',ru:'Патенты и награды',es:'Credenciales',zh:'资质与专利'})[lang])}</a><a href="${lang === 'ru' ? '/ru/press/gsea-russia-2025-jury/' : '/press/gsea-russia-2025-jury/'}">${esc(({en:'GSEA 2025 Jury',ru:'Жюри GSEA 2025',es:'Jurado GSEA 2025',zh:'GSEA 2025 评委'})[lang])}</a><a href="https://cv.ivaikin.com/" rel="me">CV &amp; Speaker Kit</a><a href="https://board.ivaikin.com/" rel="me">Board Profile</a>${identity.profiles.map(([label,url]) => `<a href="${url}" rel="me">${esc(label)}</a>`).join('')}</nav><a class="back-top" href="#top">${esc(c.backTop)}<span aria-hidden="true">↑</span></a></footer>
 </body>
 </html>
 `;

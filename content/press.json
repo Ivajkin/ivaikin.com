@@ -12,7 +12,7 @@
     "en": {
       "name": "English",
       "title": "Press & media",
-      "intro": "Verified background, releases and editorial contacts for Timothy Ivaikin.",
+      "intro": "Background, releases and editorial contacts for Timothy Ivaikin.",
       "contact": "For interviews, comments and source requests",
       "request": "Please include your outlet, topic, format, deadline and publication language.",
       "email": "Contact for media",
@@ -33,14 +33,23 @@
       "company": "Edge Ecosystem press room",
       "archiveNote": "Releases on this site are issued by Timothy Ivaikin. External publications retain their own attribution.",
       "news": [
+        "VIP Jury member at Global Student Entrepreneur Awards (GSEA Russia) 2025 Finals",
+        "Verified Credentials, 3 Software Patents & Federal Awards Archive",
+        "Roirate Anti-Crisis 2026 conference in Skolkovo",
         "Corporate Culture intensive in Moscow",
-        "Recognition from the Nasledie Mira publishing house"
+        "Letter of appreciation from the Nasledie Mira publishing house"
       ],
       "newsDeck": [
+        "Evaluated 35+ student startup finalists across 11 tracks alongside Oskar Hartmann and announced the Global Startup winner on stage at Grafit Hall, Moscow.",
+        "Fourteen primary-source scans: 3 Rospatent software registrations, Government of RF Scholarship Order No. 874, UMNIK Federal R&D Grant, HBS Online CORe (2018), MSc with Honors and executive endorsements.",
+        "Attended on 13 November 2026 and took part in the hands-on systems simulation.",
         "Participation on 13 November 2026; the organisers introduced Ivaikin as a panel speaker.",
         "Original diploma and letter of appreciation, with dated context."
       ],
       "newsDate": [
+        "Event: 5 Feb 2025 · Published: 22 Dec 2026",
+        "Primary Archive: 2012-2025 · Published: 22 Dec 2026",
+        "Event: 13 Nov 2026 · Published: 27 Nov 2026",
         "Event: 13 Nov 2026 · Release: 14 Nov 2026",
         "Documents: 7 Oct 2026 · Published: 13 Nov 2026"
       ],
@@ -48,11 +57,9 @@
       "related": "Books and interviews",
       "bioEN": "Biography in English · TXT",
       "bioRU": "Biography in Russian · TXT",
-      "updated": "Updated 14 November 2026",
+      "updated": "Updated 22 December 2026",
       "brand": "Official brand materials",
       "releaseLabel": "Press release · issued by Timothy Ivaikin",
-      "eventLabel": "Event date: 13 November 2026",
-      "publishedLabel": "Published 14 November 2026",
       "back": "Back to press room",
       "portraitCaption": "Portrait from the previously published archive. Not a photograph from the intensive.",
       "portraitDownload": "Download portrait · WebP"
@@ -60,7 +67,7 @@
     "ru": {
       "name": "Русский",
       "title": "Для СМИ",
-      "intro": "Проверенная справка о Тимофее Ивайкине, релизы и контакт для редакций.",
+      "intro": "Справка о Тимофее Ивайкине, релизы и контакт для редакций.",
       "contact": "Интервью, комментарии и запросы источников",
       "request": "Укажите издание, тему, формат, срок подготовки и язык публикации.",
       "email": "Связаться по вопросам СМИ",
@@ -81,14 +88,23 @@
       "company": "Пресс-раздел Edge Ecosystem",
       "archiveNote": "Релизы на этом сайте публикуются от имени Тимофея Ивайкина. Внешние публикации сохраняют собственную атрибуцию.",
       "news": [
+        "VIP-жюри финала Global Student Entrepreneur Awards (GSEA Russia) 2025",
+        "Архив первоисточников: 3 свидетельства Роспатента, госгранты, HBS CORe и дипломы",
+        "Конференция Roirate «Антикризис 2026» в Сколково",
         "Участие в интенсиве о корпоративной культуре в Москве",
-        "Признание от издательского дома «Наследие мира»"
+        "Благодарственное письмо издательского дома «Наследие мира»"
       ],
       "newsDeck": [
+        "5 февраля 2025 года в Grafit Hall (Москва): оценка 35+ финалистов в 11 номинациях в составе VIP-жюри с Оскаром Хартманном и объявление победителя номинации Global Startup на сцене.",
+        "14 оригинальных сканов: 3 свидетельства Роспатента на ПО, Приказ Минобрнауки №874 о стипендии Правительства РФ, грант УМНИК, HBS Online CORe (2018), диплом магистра с отличием и рекомендации.",
+        "Участие 13 ноября 2026 года в конференции о решениях при неопределенности и в практической части - симуляции работы системы.",
         "Событие 13 ноября 2026 года; организаторы представили Ивайкина как спикера панели.",
         "Оригиналы диплома и благодарности с датированным контекстом."
       ],
       "newsDate": [
+        "Событие: 05.02.2025 · Публикация: 22.12.2026",
+        "Архив: 2012-2025 · Публикация: 22.12.2026",
+        "Событие: 13.11.2026 · Публикация: 27.11.2026",
         "Событие: 13.11.2026 · Релиз: 14.11.2026",
         "Документы: 07.10.2026 · Публикация: 13.11.2026"
       ],
@@ -96,11 +112,9 @@
       "related": "Книги и интервью",
       "bioEN": "Биография на английском · TXT",
       "bioRU": "Биография на русском · TXT",
-      "updated": "Обновлено 14 ноября 2026",
+      "updated": "Обновлено 22 декабря 2026",
       "brand": "Официальные материалы бренда",
       "releaseLabel": "Пресс-релиз от имени Тимофея Ивайкина",
-      "eventLabel": "Дата события: 13 ноября 2026",
-      "publishedLabel": "Опубликовано 14 ноября 2026",
       "back": "Вернуться в раздел для СМИ",
       "portraitCaption": "Портрет из ранее опубликованного архива. Не фотография с интенсива.",
       "portraitDownload": "Скачать портрет · WebP"
@@ -108,7 +122,7 @@
     "es": {
       "name": "Español",
       "title": "Prensa y medios",
-      "intro": "Información verificada, comunicados y contacto editorial de Timothy Ivaikin.",
+      "intro": "Información, comunicados y contacto editorial de Timothy Ivaikin.",
       "contact": "Entrevistas, comentarios y fuentes",
       "request": "Indique el medio, el tema, el formato, el plazo y el idioma de publicación.",
       "email": "Contacto para medios",
@@ -129,14 +143,23 @@
       "company": "Prensa de Edge Ecosystem · inglés",
       "archiveNote": "Los comunicados de este sitio se publican en nombre de Timothy Ivaikin. Las publicaciones externas conservan su atribución. Los materiales completos están disponibles en inglés y ruso.",
       "news": [
+        "Jurado VIP en la final de Global Student Entrepreneur Awards (GSEA Russia) 2025 · inglés",
+        "Archivo verificado de patentes de software, premios y credenciales · inglés",
+        "Conferencia Anti-Crisis 2026 de Roirate en Skolkovo · inglés",
         "Participación en un encuentro sobre cultura corporativa · inglés",
-        "Reconocimiento de Nasledie Mira · inglés"
+        "Carta de agradecimiento de la editorial Nasledie Mira · inglés"
       ],
       "newsDeck": [
+        "Evaluó a más de 35 startups finalistas en 11 categorías junto a Oskar Hartmann y anunció en el escenario al ganador de Global Startup el 5 de febrero de 2025.",
+        "14 originales: 3 registros de software en Rospatent, Beca del Gobierno, beca federal UMNIK, HBS Online CORe (2018) y maestría con honores.",
+        "Asistió el 13 de noviembre de 2026 y participó en la simulación práctica del sistema.",
         "Encuentro del 13 de noviembre de 2026.",
         "Diploma y carta de agradecimiento originales."
       ],
       "newsDate": [
+        "Evento: 05.02.2025 · Publicación: 22.12.2026",
+        "Archivo: 2012-2025 · Publicación: 22.12.2026",
+        "Encuentro: 13.11.2026 · Publicación: 27.11.2026",
         "Encuentro: 13.11.2026 · Comunicado: 14.11.2026",
         "Documentos: 07.10.2026 · Publicación: 13.11.2026"
       ],
@@ -144,7 +167,7 @@
       "related": "Libros y entrevistas",
       "bioEN": "Biografía en inglés · TXT",
       "bioRU": "Biografía en ruso · TXT",
-      "updated": "Actualizado el 14 de noviembre de 2026",
+      "updated": "Actualizado el 22 de diciembre de 2026",
       "brand": "Materiales oficiales de marca",
       "portraitCaption": "Retrato del archivo publicado anteriormente. No corresponde al encuentro.",
       "portraitDownload": "Descargar retrato · WebP"
@@ -152,7 +175,7 @@
     "zh": {
       "name": "中文",
       "title": "媒体资料",
-      "intro": "Timothy Ivaikin 的已核实简介、新闻稿及媒体联系信息。",
+      "intro": "Timothy Ivaikin 的简介、新闻稿及媒体联系信息。",
       "contact": "采访、评论与资料查询",
       "request": "请注明媒体名称、主题、形式、截止时间和发布语言。",
       "email": "媒体联系",
@@ -173,14 +196,23 @@
       "company": "Edge Ecosystem 媒体资料 · 英文",
       "archiveNote": "本网站新闻稿由 Timothy Ivaikin 发布；外部报道保留各自的署名与归属。完整材料提供英文和俄文版本。",
       "news": [
+        "担任 Global Student Entrepreneur Awards (GSEA Russia) 2025 总决赛 VIP 评委 · 英文",
+        "软件知识产权、联邦奖项与学历资质原始档案 · 英文",
+        "Roirate 反危机 2026 斯科尔科沃会议 · 英文",
         "参加莫斯科企业文化活动 · 英文",
-        "获 Nasledie Mira 出版机构表彰 · 英文"
+        "Nasledie Mira 出版机构感谢信 · 英文"
       ],
       "newsDeck": [
+        "2025 年 2 月 5 日在莫斯科 Grafit Hall 与 Oskar Hartmann 等共同评审 11 个赛道 35+ 支入围创业团队，并在舞台揭晓 Global Startup 获奖者。",
+        "14 份原件扫描：3 项 Rospatent 软件登记证书、联邦政府奖学金、UMNIK 研发基金、哈佛商学院在线 CORe（2018）及荣誉硕士学位。",
+        "2026 年 11 月 13 日参加会议，并参与系统实践模拟。",
         "活动日期为 2026 年 11 月 13 日。",
         "证书及感谢信原件。"
       ],
       "newsDate": [
+        "活动：2025.02.05 · 发布：2026.12.22",
+        "档案：2012-2025 · 发布：2026.12.22",
+        "活动：2026.11.13 · 发布：2026.11.27",
         "活动：2026.11.13 · 发布：2026.11.14",
         "文件：2026.10.07 · 发布：2026.11.13"
       ],
@@ -188,7 +220,7 @@
       "related": "书籍与访谈",
       "bioEN": "英文简介 · TXT",
       "bioRU": "俄文简介 · TXT",
-      "updated": "更新于 2026 年 11 月 14 日",
+      "updated": "更新于 2026 年 12 月 22 日",
       "brand": "官方品牌资料",
       "portraitCaption": "来自此前已公开的存档肖像，并非本次活动照片。",
       "portraitDownload": "下载肖像 · WebP"
@@ -200,34 +232,167 @@
   ],
   "logo": null,
   "archiveURLs": [
+    "/press/gsea-russia-2025-jury/",
+    "/credentials/",
+    "/press/roirate-antikrizis-2026-11-13/",
     "/press/corporate-culture-2026-11-13/",
     "/en/recognition/nasledie-mira-2026/"
   ],
   "archiveURLsRU": [
+    "/ru/press/gsea-russia-2025-jury/",
+    "/ru/credentials/",
+    "/ru/press/roirate-antikrizis-2026-11-13/",
     "/ru/press/corporate-culture-2026-11-13/",
     "/ru/recognition/nasledie-mira-2026/"
   ],
   "downloadPrefix": "biography",
   "articles": {
-    "ru": [
-      "Тимофей Ивайкин принял участие в интенсиве «Корпоративная культура, или Искусство видеть людей»",
-      "В центре программы — управленческие решения, ответственность и поведение команды в период изменений.",
-      "Москва. 13 ноября предприниматель, основатель Edge Ecosystem и автор Тимофей Ивайкин принял участие в интенсиве «Корпоративная культура, или Искусство видеть людей». Организаторы представили его в составе спикеров панельной дискуссии. Программа включала обсуждение корпоративной культуры и игру-симуляцию «Совет директоров».",
-      "В подготовке к панели Ивайкин выделил два управленческих вопроса: как строить организацию, в которой новые лидеры способны брать ответственность за результат, и какие принципы помогают сохранять устойчивость при расширении команды и запуске проектов.",
-      "Учебные материалы интенсива предлагали рассматривать повторяющиеся сценарии поведения в конкретной управленческой ситуации: переходить от догадок к наблюдению, обсуждать действия без перехода на личности и замечать условия, при которых решения откладываются или исполняются поспешно.",
-      "Практическая ценность такого разбора — возможность проверить устройство работы до выводов о качествах человека. Понятен ли ожидаемый результат? Есть ли у исполнителя полномочия, данные и ресурсы? Как принимается решение при разногласиях? Ответы позволяют обсуждать ответственность предметно и сохранять уважение к участникам команды.",
-      "Ивайкин работает на пересечении предпринимательства, бизнес-моделей, процессов и реализации. В этой рамке корпоративная культура связана с повседневными решениями: как согласуется работа, передаются полномочия и проверяется результат. Цифровые продукты и автоматизация поддерживают эти договорённости, когда их содержание уже понятно.",
-      "Тимофей Ивайкин — предприниматель, основатель Edge Ecosystem и автор книг Good Results и Shattering Limits. Его работа объединяет исследование рынка и потребностей, бизнес-модели, процессы и организацию реализации. Для редакций и деловых контактов: https://ivaikin.com/ru/ · https://t.me/TIMOTHYIVAIKIN"
-    ],
-    "en": [
-      "Timothy Ivaikin attends the Corporate Culture intensive in Moscow",
-      "The programme explored management decisions, accountability and team behaviour during organisational change.",
-      "Moscow. Entrepreneur, Edge Ecosystem founder and author Timothy Ivaikin attended “Corporate Culture, or the Art of Seeing People” on 13 November 2026. The organisers introduced him as a panel speaker. The programme combined a discussion of corporate culture with a Board of Directors simulation.",
-      "During preparation, Ivaikin identified two management questions: how to build an organisation in which new leaders can take responsibility for outcomes, and which principles help a growing team remain effective as new projects begin.",
-      "The workshop materials examined recurring management behaviours and the conditions in which they arise. A useful practical distinction is between observing a person's actions and assuming their motives. Before drawing conclusions, a manager can check whether the expected outcome is clear and whether the person has the information, authority and resources needed to deliver it.",
-      "This connects corporate culture to everyday decisions: how work is agreed, authority is delegated and results are accepted. Technology and automation can support those arrangements when their substance is clear.",
-      "Timothy Ivaikin is an entrepreneur, founder of Edge Ecosystem and author of Good Results and Shattering Limits. His work spans market needs, business models, processes and implementation.",
-      "Media and business contact: https://ivaikin.com/ · https://t.me/TIMOTHYIVAIKIN"
-    ]
+    "gsea-russia-2025-jury": {
+      "eventDate": "2025-02-05",
+      "publishedDate": "2026-12-22",
+      "eventLabel": {
+        "en": "Event date: 5 February 2025 · Grafit Hall, Moscow",
+        "ru": "Дата события: 5 февраля 2025 · Grafit Hall, Москва"
+      },
+      "publishedLabel": {
+        "en": "Published 22 December 2026",
+        "ru": "Опубликовано 22 декабря 2026"
+      },
+      "ogImage": "/assets/press/gsea-russia-2025-stage-closeup.jpg",
+      "video": {
+        "src": "/assets/press/gsea-russia-2025-stage-web.mp4",
+        "poster": "/assets/press/gsea-russia-2025-stage-closeup.webp",
+        "width": 1280,
+        "height": 720,
+        "duration": "PT33S",
+        "caption": {
+          "en": "Stage video (0:33): Timothy Ivaikin announcing Alexey Chvankov as the Global Startup winner at the GSEA Russia 2025 National Finals, Grafit Hall, Moscow, 5 February 2025.",
+          "ru": "Видео со сцены (0:33): Тимофей Ивайкин объявляет Алексея Чванькова победителем номинации Global Startup на национальном финале GSEA Russia 2025, Grafit Hall, Москва, 5 февраля 2025."
+        }
+      },
+      "image": {
+        "src": "/assets/press/gsea-russia-2025-jury-top-row.webp",
+        "width": 1600,
+        "height": 770,
+        "wide": true,
+        "alt": {
+          "en": "Official GSEA Russia 2025 VIP Jury board on gsea.ru featuring Oskar Hartmann, Timothy Ivaikin, Pavel Frolov and Oleg Volkosh.",
+          "ru": "Официальный состав VIP-жюри GSEA Russia 2025 на сайте gsea.ru: Оскар Хартманн, Тимофей Ивайкин, Павел Фролов, Олег Волкош."
+        },
+        "caption": {
+          "en": "Official GSEA Russia 2025 VIP Jury panel (gsea.ru): Oskar Hartmann, Timothy Ivaikin, Pavel Frolov and Oleg Volkosh.",
+          "ru": "Официальный состав VIP-жюри GSEA Russia 2025 (gsea.ru): Оскар Хартманн, Тимофей Ивайкин, Павел Фролов и Олег Волкош."
+        }
+      },
+      "secondaryImage": {
+        "src": "/assets/press/gsea-russia-2025-stage-wide.webp",
+        "width": 1600,
+        "height": 900,
+        "wide": true,
+        "alt": {
+          "en": "Timothy Ivaikin on stage at the GSEA Russia 2025 National Finals under the Global Startup nomination backdrop.",
+          "ru": "Тимофей Ивайкин на сцене национального финала GSEA Russia 2025 при объявлении номинации Global Startup."
+        },
+        "caption": {
+          "en": "Presenting the Global Startup nomination on stage at Grafit Hall, Moscow, 5 February 2025.",
+          "ru": "Объявление победителя номинации Global Startup на сцене Grafit Hall, Москва, 5 февраля 2025."
+        }
+      },
+      "ru": [
+        "Тимофей Ивайкин вошел в состав VIP-жюри национального финала Global Student Entrepreneur Awards (GSEA Russia) 2025",
+        "Основатель Edge Ecosystem оценил более 35 финалистов в 11 номинациях вместе с ведущими предпринимателями и инвесторами и объявил на сцене победителя номинации Global Startup.",
+        "Москва. 5 февраля 2025 года предприниматель и основатель Edge Ecosystem Тимофей Ивайкин принял участие в работе VIP-жюри национального финала международной премии Global Student Entrepreneur Awards (GSEA Russia) 2025, прошедшего в Grafit Hall в Москве. Премия является российским этапом глобального конкурса студенческого предпринимательства, основанного Entrepreneurs' Organization (EO).",
+        "В состав VIP-жюри финала также вошли Оскар Хартманн (серийный предприниматель, международный инвестор, сооснователь «Эквиум»), Сергей Иванов (исполнительный директор и член совета директоров ГК «ЭФКО»), Павел Фролов (основатель компании ROBBO), Олег Волкош (президент Mediaplus Group Russia) и другие основатели технологических компаний и инвесторы.",
+        "В рамках отбора и очной оценки финалистов Ивайкин проанализировал более 35 действующих компаний в 11 конкурсных номинациях, включая «IT-Решения», «Робототехника и ИИ», «Инновация» и «Social Impact». При оценке проектов фокус делался на подтвержденной выручке, устойчивости бизнес-модели, технологической глубине продукта и способности основателя масштабировать бизнес на международные рынки.",
+        "На главной сцене финала Тимофей Ивайкин объявил победителя в номинации Global Startup - Алексея Чванькова, отметив высокий уровень проектов и готовность молодых предпринимателей выходить за рамки локального рынка.",
+        "«Для меня работа в жюри GSEA - это возможность увидеть новое поколение технологических основателей в деле и поддержать тех, кто уже сегодня строит системные компании с международным потенциалом. Разница между идеей и масштабируемым бизнесом всегда видна в цифрах, архитектуре продукта и дисциплине исполнения», - отметил Тимофей Ивайкин.",
+        "Тимофей Ивайкин - предприниматель, основатель Edge Ecosystem и автор книг Good Results и Shattering Limits. Сайт премии: https://gsea.ru/ · Разбор критериев оценки в блоге: https://ivaikin.com/ru/blog/gsea-russia-2025-jury/ · Контакт для редакций и деловых запросов: https://ivaikin.com/ru/ · https://t.me/TIMOTHYIVAIKIN"
+      ],
+      "en": [
+        "Timothy Ivaikin serves on the VIP Jury at the Global Student Entrepreneur Awards (GSEA Russia) 2025 National Finals",
+        "The Edge Ecosystem founder evaluated 35+ student startup finalists across 11 tracks alongside Oskar Hartmann and other founders and investors, and presented the Global Startup award on stage.",
+        "Moscow. On 5 February 2025, entrepreneur and Edge Ecosystem founder Timothy Ivaikin served as a VIP Jury member at the National Finals of the Global Student Entrepreneur Awards (GSEA Russia) 2025, held at Grafit Hall in Moscow. GSEA is the national stage of the global student entrepreneurship competition run by the Entrepreneurs' Organization (EO).",
+        "Ivaikin joined a VIP Jury panel that included Oskar Hartmann (serial entrepreneur, international investor, co-founder of Equium), Sergey Ivanov (Executive Director and Board Member at EFKO Group), Pavel Frolov (founder of ROBBO), Oleg Volkosh (President of Mediaplus Group Russia) and other technology founders and investors.",
+        "Across the finalist evaluation round, Ivaikin reviewed and scored more than 35 operating student-founded businesses across 11 competition tracks, including IT Solutions, Robotics & AI, Innovation and Social Impact. Evaluation focused on verified revenue traction, business-model resilience, technical depth and readiness to scale into international markets.",
+        "On the main stage of the finals, Timothy Ivaikin presented and announced Alexey Chvankov as the winner of the Global Startup nomination, highlighting the calibre of early-stage founders building beyond domestic boundaries.",
+        "\"Judging GSEA puts you directly in front of the next generation of technical founders who are already running real operating companies,\" said Timothy Ivaikin. \"The gap between a pitch deck and a globally scalable company always shows up in unit economics, product architecture and execution discipline.\"",
+        "Timothy Ivaikin is an entrepreneur, founder of Edge Ecosystem and author of Good Results and Shattering Limits. Official competition website: https://gsea.ru/ · Media and business contact: https://ivaikin.com/ · https://t.me/TIMOTHYIVAIKIN"
+      ]
+    },
+    "corporate-culture-2026-11-13": {
+      "eventDate": "2026-11-13",
+      "publishedDate": "2026-11-14",
+      "eventLabel": {
+        "en": "Event date: 13 November 2026",
+        "ru": "Дата события: 13 ноября 2026"
+      },
+      "publishedLabel": {
+        "en": "Published 14 November 2026",
+        "ru": "Опубликовано 14 ноября 2026"
+      },
+      "ru": [
+        "Тимофей Ивайкин принял участие в интенсиве «Корпоративная культура, или Искусство видеть людей»",
+        "В центре программы — управленческие решения, ответственность и поведение команды в период изменений.",
+        "Москва. 13 ноября предприниматель, основатель Edge Ecosystem и автор Тимофей Ивайкин принял участие в интенсиве «Корпоративная культура, или Искусство видеть людей». Организаторы представили его в составе спикеров панельной дискуссии. Программа включала обсуждение корпоративной культуры и игру-симуляцию «Совет директоров».",
+        "В подготовке к панели Ивайкин выделил два управленческих вопроса: как строить организацию, в которой новые лидеры способны брать ответственность за результат, и какие принципы помогают сохранять устойчивость при расширении команды и запуске проектов.",
+        "Учебные материалы интенсива предлагали рассматривать повторяющиеся сценарии поведения в конкретной управленческой ситуации: переходить от догадок к наблюдению, обсуждать действия без перехода на личности и замечать условия, при которых решения откладываются или исполняются поспешно.",
+        "Практическая ценность такого разбора — возможность проверить устройство работы до выводов о качествах человека. Понятен ли ожидаемый результат? Есть ли у исполнителя полномочия, данные и ресурсы? Как принимается решение при разногласиях? Ответы позволяют обсуждать ответственность предметно и сохранять уважение к участникам команды.",
+        "Ивайкин работает на пересечении предпринимательства, бизнес-моделей, процессов и реализации. В этой рамке корпоративная культура связана с повседневными решениями: как согласуется работа, передаются полномочия и проверяется результат. Цифровые продукты и автоматизация поддерживают эти договорённости, когда их содержание уже понятно.",
+        "Тимофей Ивайкин — предприниматель, основатель Edge Ecosystem и автор книг Good Results и Shattering Limits. Его работа объединяет исследование рынка и потребностей, бизнес-модели, процессы и организацию реализации. Для редакций и деловых контактов: https://ivaikin.com/ru/ · https://t.me/TIMOTHYIVAIKIN"
+      ],
+      "en": [
+        "Timothy Ivaikin attends the Corporate Culture intensive in Moscow",
+        "The programme explored management decisions, accountability and team behaviour during organisational change.",
+        "Moscow. Entrepreneur, Edge Ecosystem founder and author Timothy Ivaikin attended “Corporate Culture, or the Art of Seeing People” on 13 November 2026. The organisers introduced him as a panel speaker. The programme combined a discussion of corporate culture with a Board of Directors simulation.",
+        "During preparation, Ivaikin identified two management questions: how to build an organisation in which new leaders can take responsibility for outcomes, and which principles help a growing team remain effective as new projects begin.",
+        "The workshop materials examined recurring management behaviours and the conditions in which they arise. A useful practical distinction is between observing a person's actions and assuming their motives. Before drawing conclusions, a manager can check whether the expected outcome is clear and whether the person has the information, authority and resources needed to deliver it.",
+        "This connects corporate culture to everyday decisions: how work is agreed, authority is delegated and results are accepted. Technology and automation can support those arrangements when their substance is clear.",
+        "Timothy Ivaikin is an entrepreneur, founder of Edge Ecosystem and author of Good Results and Shattering Limits. His work spans market needs, business models, processes and implementation.",
+        "Media and business contact: https://ivaikin.com/ · https://t.me/TIMOTHYIVAIKIN"
+      ]
+    },
+    "roirate-antikrizis-2026-11-13": {
+      "eventDate": "2026-11-13",
+      "publishedDate": "2026-11-27",
+      "eventLabel": {
+        "en": "Event date: 13 November 2026",
+        "ru": "Дата события: 13 ноября 2026"
+      },
+      "publishedLabel": {
+        "en": "Published 27 November 2026",
+        "ru": "Опубликовано 27 ноября 2026"
+      },
+      "image": {
+        "src": "/assets/press/roirate-antikrizis-2026-11-13-01.jpg",
+        "width": 1000,
+        "height": 1500,
+        "alt": {
+          "ru": "Тимофей Ивайкин на конференции «Антикризис 2026». Фото: Roirate",
+          "en": "Timothy Ivaikin at Anti-Crisis 2026. Photo: Roirate"
+        },
+        "caption": {
+          "ru": "Тимофей Ивайкин на конференции «Антикризис 2026». Фото: Roirate",
+          "en": "Timothy Ivaikin at Anti-Crisis 2026. Photo: Roirate"
+        }
+      },
+      "ru": [
+        "Тимофей Ивайкин принял участие в конференции Roirate «Антикризис 2026» в Сколково",
+        "Предприниматели и продуктовые команды обсуждали, как проверять спрос, распределять бюджет и принимать решения в условиях неопределенности.",
+        "Москва. 13 ноября 2026 года предприниматель, основатель Edge Ecosystem и автор Тимофей Ивайкин принял участие в конференции «Антикризис 2026. Как получить прибыль в период нестабильности». Конференцию провела компания ROIRATE в бизнес-центре «Стратос» в Сколково. Ивайкин также участвовал в практической части программы - симуляции работы системы.",
+        "По данным организатора, программа объединила шесть выступлений: о восприятии кризиса, медиа внутри компании, запуске продукта при ограниченных ресурсах, возможностях Кластера медиатехнологий, геймификации продукта и системном подходе к стратегии в связке «люди, системы и ИИ».",
+        "Для собственника бизнеса в период нестабильности главный вопрос - куда направить ограниченный бюджет. Ответ начинается с проверки: есть ли подтвержденный спрос, возвращаются ли клиенты, кто отвечает за результат и как его принимают. Ускорение отдельных операций, в том числе с помощью ИИ, полезно тогда, когда организация способна проверить дополнительный объем работы и довести его до результата для клиента.",
+        "Ивайкин работает на пересечении предпринимательства, бизнес-моделей, процессов и реализации. Edge Ecosystem создает CRM, внутренние порталы, интеграции и автоматизацию и занимается антикризисным управлением цифровыми проектами. В этой рамке системный подход означает, что ответственность, данные и правила проверки договорены до выбора инструмента.",
+        "Тимофей Ивайкин - предприниматель, основатель Edge Ecosystem (ООО «ЭДЖ ЭКОСИСТЕМА») и автор книг Good Results и Shattering Limits. Программа конференции: https://roirate.ru/product-ecology-workshop. Для редакций и деловых контактов: https://ivaikin.com/ru/ · https://t.me/TIMOTHYIVAIKIN"
+      ],
+      "en": [
+        "Timothy Ivaikin attends Roirate's Anti-Crisis 2026 conference in Skolkovo",
+        "Entrepreneurs and product teams discussed how to validate demand, allocate budgets and make decisions under uncertainty.",
+        "Moscow. On 13 November 2026, entrepreneur, Edge Ecosystem founder and author Timothy Ivaikin attended \"Anti-Crisis 2026: How to Stay Profitable in Unstable Times\", a conference hosted by ROIRATE at the Stratos business centre in Skolkovo. Ivaikin also took part in the programme's hands-on systems simulation.",
+        "According to the organiser, the programme included six sessions: how people perceive a crisis, in-house media, launching a product with limited resources, opportunities of the Media Technology Cluster, product gamification, and a systems approach to strategy that connects people, systems and AI.",
+        "In unstable markets, a business owner's first question is where to put a limited budget. The answer starts with evidence: confirmed demand, repeat customers, clear ownership of the outcome and an agreed way to accept it. Faster work, including work done with AI, pays off when the organisation can review the extra output and turn it into a result for the customer.",
+        "Ivaikin works at the intersection of entrepreneurship, business models, processes and delivery. Edge Ecosystem builds CRM, internal portals, integrations and automation and provides turnaround management for digital projects. In this frame, a systems approach means agreeing on responsibilities, data and verification rules before choosing a tool.",
+        "Timothy Ivaikin is an entrepreneur, founder of Edge Ecosystem and author of Good Results and Shattering Limits. Programme: https://roirate.ru/product-ecology-workshop. Media and business contact: https://ivaikin.com/ · https://t.me/TIMOTHYIVAIKIN"
+      ]
+    }
   }
 }

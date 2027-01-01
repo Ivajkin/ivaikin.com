@@ -214,7 +214,9 @@ const PRESERVED = [
 
 test('legacy assets and interview content are preserved while the isolated analytics integration can change', () => {
   for (const path of PRESERVED) assert.equal(read(path), upstream(path), `Existing public artifact changed: ${path}`);
-  const withoutInterviewAnalytics = html => html.replace(/<script src="\.\.\/\.\.\/\.\.\/assets\/interviews\/tai-chi-business\/interview-analytics\.js" defer><\/script>\n/g, '');
+  const withoutInterviewAnalytics = html => html.replace(/<script src="\.\.\/\.\.\/\.\.\/assets\/interviews\/tai-chi-business\/interview-analytics\.js" defer><\/script>\n/g, '')
+    // The participants credit (Shifu and the Academy, 19.11.2026) is the only other approved addition.
+    .replace(/<div class="caption-note"><strong>(?:Участники|Participants):<\/strong>.*?<\/div>\n/g, '');
   for (const { path } of INTERVIEWS) {
     const file = path.slice(1) + 'index.html';
     assert.equal(withoutInterviewAnalytics(read(file)), withoutInterviewAnalytics(upstream(file)),
@@ -224,16 +226,27 @@ test('legacy assets and interview content are preserved while the isolated analy
     'The child-page redirect script must not replace legacy homepage behavior');
 });
 
+test('interview pages name the Academy founder and link to the Academy site', () => {
+  for (const { path } of INTERVIEWS) {
+    const html = read(path.slice(1) + 'index.html');
+    assert.match(html, /<div class="caption-note"><strong>(?:Участники|Participants):<\/strong>/);
+    assert.match(html, /Vladimir Sidorov|Владимир Сидоров/);
+    assert.ok(html.includes('<a href="https://taijipro.com" rel="noopener">'), `Academy link missing: ${path}`);
+  }
+});
+
 test('sitemap keeps child profiles and independent interview entries alongside new homepages', () => {
   const sitemap = read('sitemap.xml');
   assert.match(sitemap, /<urlset\b[^>]*xmlns=["']http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9["']/);
   const homes = ['/', '/ru/', '/es/', '/zh/'];
   const recognition = ['/en/recognition/nasledie-mira-2026/', '/ru/recognition/nasledie-mira-2026/'];
-  const press = ['/press/', '/ru/press/', '/es/press/', '/zh/press/', '/press/corporate-culture-2026-11-13/', '/ru/press/corporate-culture-2026-11-13/'];
+  const press = ['/press/', '/ru/press/', '/es/press/', '/zh/press/', '/press/gsea-russia-2025-jury/', '/ru/press/gsea-russia-2025-jury/', '/press/corporate-culture-2026-11-13/', '/ru/press/corporate-culture-2026-11-13/', '/press/roirate-antikrizis-2026-11-13/', '/ru/press/roirate-antikrizis-2026-11-13/'];
   const books = ['', 'ru/', 'es/', 'zh/'].flatMap(prefix => ['good-results', 'shattering-limits'].map(slug => `/${prefix}books/${slug}/`));
-  const owned = new Set([...LANDINGS.map(route => ORIGIN + route.path), ...homes.map(path => ORIGIN + path), ...recognition.map(path => ORIGIN + path), ...books.map(path => ORIGIN + path), ...press.map(path => ORIGIN + path), ...['/ru/blog/', '/ru/blog/ai-enterprise-projects/'].map(path => ORIGIN + path)]);
+  const owned = new Set([...LANDINGS.map(route => ORIGIN + route.path), ...homes.map(path => ORIGIN + path), ...books.map(path => ORIGIN + path), ...press.map(path => ORIGIN + path), ...['/credentials/', '/ru/credentials/', '/ru/blog/', '/ru/blog/kelly-growth-traps/', '/ru/blog/gsea-russia-2025-jury/', '/ru/blog/ai-enterprise-projects/', '/ru/blog/antikrizis-produkt-2026/'].map(path => ORIGIN + path)]);
+  for (const p of ['/ladder/1/', '/ladder/4/', '/ru/ladder/1/', '/ru/ladder/4/']) owned.add(ORIGIN + p);
   const oldEntries = blocks(upstream('sitemap.xml'), 'url')
-    .filter(entry => !owned.has(decode(blocks(entry.content, 'loc')[0]?.content.trim())));
+    .filter(entry => !owned.has(decode(blocks(entry.content, 'loc')[0]?.content.trim())))
+    .filter(entry => !recognition.some(path => decode(blocks(entry.content, 'loc')[0]?.content.trim()) === ORIGIN + path));
   const currentEntries = blocks(sitemap, 'url');
   const locations = currentEntries.map(entry => decode(blocks(entry.content, 'loc')[0]?.content.trim()));
   const oldLocations = oldEntries.map(entry => decode(blocks(entry.content, 'loc')[0]?.content.trim()));

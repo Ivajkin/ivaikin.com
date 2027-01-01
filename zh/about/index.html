@@ -36,7 +36,37 @@
 <link rel="preload" href="/assets/home/fonts/manrope-bold.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/home/home.css">
 <script src="/assets/home/home.js" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://ivaikin.com/zh/about/#profile","url":"https://ivaikin.com/zh/about/","name":"Timothy Ivaikin — Edge Ecosystem 与 EdgeFocus 创始人","description":"Timothy Ivaikin 是企业家、Edge Ecosystem 创始人。他将软件、IT 基础设施与团队协作结合起来，推动数字产品与服务上线。","inLanguage":"zh","mainEntity":{"@type":"Person","@id":"https://ivaikin.com/#person","name":"Timothy Ivaikin","alternateName":"Тимофей Ивайкин","url":"https://ivaikin.com/","image":"https://ivaikin.com/assets/home/timothy-ivaikin.jpg","description":"Edge Ecosystem 创始人。与团队共同打造 EdgeFocus。《Good Results》和《Shattering Limits》的作者。","sameAs":["https://www.linkedin.com/in/timothyivaikin","https://www.youtube.com/@TimothyIvaikin","https://github.com/Ivajkin","https://ivaikin.medium.com/","https://t.me/timothyivaikin"]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://ivaikin.com/zh/about/#profile","url":"https://ivaikin.com/zh/about/","name":"Timothy Ivaikin — Edge Ecosystem 与 EdgeFocus 创始人","description":"Timothy Ivaikin 是企业家、Edge Ecosystem 创始人。他将软件、IT 基础设施与团队协作结合起来，推动数字产品与服务上线。","inLanguage":"zh","mainEntity":{"@type":"Person","@id":"https://ivaikin.com/#person","name":"Timothy Ivaikin","alternateName":"Тимофей Ивайкин","url":"https://ivaikin.com/","image":"https://ivaikin.com/assets/home/timothy-ivaikin.jpg","description":"Edge Ecosystem 创始人。与团队共同打造 EdgeFocus。《Good Results》和《Shattering Limits》的作者。","sameAs":["https://www.linkedin.com/in/timothyivaikin","https://www.youtube.com/@TimothyIvaikin","https://github.com/Ivajkin","https://ivaikin.medium.com/","https://t.me/timothyivaikin","https://cv.ivaikin.com/","https://board.ivaikin.com/"],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"CORe (Credential of Readiness)","description":"Harvard Business School Online (formerly HBX) program: Business Analytics, Economics for Managers, Financial Accounting. Grade: Pass.","credentialCategory":"certificate","dateCreated":"2018-09-17","recognizedBy":{"@type":"EducationalOrganization","name":"Harvard Business School Online","url":"https://online.hbs.edu/"}}]}}</script>
+<!-- Unified Analytics (GTM-WXMB3PPH -> GA4 + Yandex.Metrika 108284737, deferred) -->
+<script>
+(function(){
+  if (typeof window === 'undefined' || typeof document === 'undefined' || typeof window.addEventListener !== 'function') return;
+  if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.pathname.indexOf('/.staging/') === 0) return;
+  var loaded = false;
+  function loadAnalytics(){
+    if (loaded) return; loaded = true;
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+      var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+      j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WXMB3PPH');
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a);
+    })(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');
+    ym(108284737,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once unregister identify alias people.set people.set_once set_config reset opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init('phc_yamNjvPL6xs99uxuSIki6h463eiqlewsNoV5IeTRwAT',{api_host:'https://eu.i.posthog.com',person_profiles:'identified_only',capture_pageview:true,capture_pageleave:true,autocapture:true,disable_session_recording:true});
+  }
+  function schedule(){
+    if ('requestIdleCallback' in window) requestIdleCallback(loadAnalytics, {timeout: 3000});
+    else setTimeout(loadAnalytics, 800);
+  }
+  if (document.readyState === 'complete') schedule();
+  else window.addEventListener('load', schedule, {once: true});
+})();
+</script>
+<!-- /Unified Analytics -->
 </head>
 <body id="top">
 <a class="skip-link" href="#main">跳转到正文</a>
@@ -89,10 +119,12 @@
     </div>
   </section>
   <section class="faq wrap" aria-labelledby="faq-title"><h2 id="faq-title">几个常见问题</h2><div><details><summary>Timothy Ivaikin 是谁？<span aria-hidden="true">+</span></summary><p>Timothy Ivaikin（Тимофей Ивайкин）是企业家、Edge Ecosystem 创始人，与团队共同打造 EdgeFocus，也是《Good Results》和《Shattering Limits》的作者。</p></details>
+<details><summary>你的硕士论文研究了什么？<span aria-hidden="true">+</span></summary><p>2014 年，我以优异成绩获得了哈巴罗夫斯克太平洋国立大学的软件工程硕士学位。我的论文研究的是服务企业管理者面临的一个问题：如何让各分支机构的业务流程实现自动化，并跟踪每个分支机构的关键指标。</p></details>
+<details><summary>你有怎样的商业教育背景？<span aria-hidden="true">+</span></summary><p>Timothy 于 2017 年期完成了哈佛商学院在线（Harvard Business School Online，前身为 HBX）的证书项目 CORe（Credential of Readiness），课程包括商业分析、管理者经济学和财务会计。他也是 HBS Online Community（HBS Online 学员网络）的成员。在客户项目中，这意味着数字产品会与预算、经济性和可衡量的结果一起规划。</p></details>
 <details><summary>我们可以在哪些方面合作？<span aria-hidden="true">+</span></summary><p>需要软件、IT 基础设施与团队协作的数字产品和服务，包括客户门户、内部系统、系统集成与自动化。请先介绍你的业务现状和需要达成的结果。</p></details>
 <details><summary>可以邀请你参加访谈或活动吗？<span aria-hidden="true">+</span></summary><p>可以。请提供主题、受众、形式和拟定日期。相关话题包括数字产品开发、领导力、授权委派和工作组织。</p></details></div></section>
   <section id="contact" class="contact" aria-labelledby="contact-title"><div class="wrap contact-inner"><div><p class="eyebrow">联系我</p><h2 id="contact-title">你正在构建什么？</h2><p class="contact-body">请告诉我需要实现什么、为谁服务，以及目前处于哪个阶段。如果你想探讨合作、安排访谈或邀请演讲，请说明主题和参与者。</p></div><div class="contact-actions"><a class="button light" href="https://t.me/timothyivaikin">通过 Telegram 联系我<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.5"/></svg></a><a class="email-link" href="mailto:hello@edgeivaikin.com">hello@edgeivaikin.com</a><p>简短、具体的介绍，是一个好的开始。</p></div></div></section>
 </main>
-<footer class="footer wrap"><div><a class="footer-name" href="/zh/about/">Timothy Ivaikin</a><p>技术。领导力。人的可能性。</p></div><nav aria-label="Timothy Ivaikin — profiles"><a href="https://www.linkedin.com/in/timothyivaikin" rel="me">LinkedIn</a><a href="https://www.youtube.com/@TimothyIvaikin" rel="me">YouTube</a><a href="https://github.com/Ivajkin" rel="me">GitHub</a><a href="https://ivaikin.medium.com/" rel="me">Medium</a></nav><a class="back-top" href="#top">返回顶部<span aria-hidden="true">↑</span></a></footer>
+<footer class="footer wrap"><div><a class="footer-name" href="/zh/about/">Timothy Ivaikin</a><p>技术。领导力。人的可能性。</p></div><nav aria-label="Timothy Ivaikin — profiles"><a href="/credentials/">资质与专利</a><a href="/press/gsea-russia-2025-jury/">GSEA 2025 评委</a><a href="https://cv.ivaikin.com/" rel="me">CV &amp; Speaker Kit</a><a href="https://board.ivaikin.com/" rel="me">Board Profile</a><a href="https://www.linkedin.com/in/timothyivaikin" rel="me">LinkedIn</a><a href="https://www.youtube.com/@TimothyIvaikin" rel="me">YouTube</a><a href="https://github.com/Ivajkin" rel="me">GitHub</a><a href="https://ivaikin.medium.com/" rel="me">Medium</a></nav><a class="back-top" href="#top">返回顶部<span aria-hidden="true">↑</span></a></footer>
 </body>
 </html>

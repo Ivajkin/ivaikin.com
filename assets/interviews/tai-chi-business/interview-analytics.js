@@ -36,7 +36,7 @@
     if (url.protocol === 'https:' || url.protocol === 'http:') referrer = url.origin + '/';
   } catch { /* No referrer is an ordinary direct visit. */ }
   const cleanLocation = location.origin + location.pathname;
-  const measurementId = 'G-2Z5VJ13B20';
+  const measurementId = 'G-7PL73GGY1E';
   window.dataLayer = window.dataLayer || [];
   const existingTag = typeof window.gtag === 'function';
   if (!existingTag) window.gtag = function () { window.dataLayer.push(arguments); };
@@ -78,4 +78,24 @@
       entry_content: entry.content,
     });
   });
+})();
+
+// Unified Analytics (Yandex.Metrika 108284737 + PostHog EU (GA4 G-7PL73GGY1E loaded directly), deferred)
+(function(){
+  if (typeof window === 'undefined' || typeof document === 'undefined' || typeof window.addEventListener !== 'function') return;
+  if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.pathname.indexOf('/.staging/') === 0) return;
+  var loaded = false;
+  function loadUnified(){
+    if (loaded) return; loaded = true;
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a);
+    })(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');
+    ym(108284737,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once unregister identify alias people.set people.set_once set_config reset opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init('phc_yamNjvPL6xs99uxuSIki6h463eiqlewsNoV5IeTRwAT',{api_host:'https://eu.i.posthog.com',person_profiles:'identified_only',capture_pageview:true,capture_pageleave:true,autocapture:true,disable_session_recording:true});
+  }
+  if (document.readyState === 'complete') setTimeout(loadUnified, 800);
+  else window.addEventListener('load', function(){ setTimeout(loadUnified, 800); }, {once: true});
 })();

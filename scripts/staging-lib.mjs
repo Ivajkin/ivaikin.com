@@ -20,7 +20,7 @@ export function transformHtml(source, prefix, release) {
   let html = source.replace(/<meta\b[^>]*\bname=["'](?:robots|referrer)["'][^>]*>\s*/gi, '');
   // Staged copies must not send analytics or form data to production services.
   html = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, script =>
-    /googletagmanager\.com|google-analytics\.com|\bgtag\s*\(|\bsrc=["'][^"']*analytics\.js/i.test(script) ? '' : script);
+    /googletagmanager\.com|google-analytics\.com|mc\.yandex\.ru|posthog\.com|\bgtag\s*\(|\bym\s*\(|\bsrc=["'][^"']*analytics\.js/i.test(script) ? '' : script);
   html = html.replace(/<form\b[^>]*>/gi, tag => tag.replace(/\saction=(['"])[\s\S]*?\1/i, '')
     .replace(/>$/, ' action="#" data-staging-form="disabled">'));
   html = html.replace(/<button\b[^>]*type=["']submit["'][^>]*>/gi, tag => tag.replace(/>$/, ' disabled>'));
@@ -57,9 +57,10 @@ export async function packageSite(root, target, rawConfig, release, sourceCommit
   validateRelease(release);
   await mkdir(target, { recursive: true });
   const pages = ['index.html','ru/index.html','es/index.html','zh/index.html','about/index.html','ru/about/index.html','es/about/index.html','zh/about/index.html','en/interviews/tai-chi-business/index.html','ru/interviews/tai-chi-business/index.html','en/recognition/nasledie-mira-2026/index.html','ru/recognition/nasledie-mira-2026/index.html'];
-  pages.push('ru/blog/index.html','ru/blog/ai-enterprise-projects/index.html');
+  pages.push('ru/blog/index.html','ru/blog/ai-enterprise-projects/index.html','ru/blog/antikrizis-produkt-2026/index.html');
   for (const lang of ['','ru/','es/','zh/']) pages.push(`${lang}press/index.html`);
   for (const lang of ['','ru/']) pages.push(`${lang}press/corporate-culture-2026-11-13/index.html`);
+  for (const lang of ['','ru/']) pages.push(`${lang}press/roirate-antikrizis-2026-11-13/index.html`);
   for (const lang of ['','ru/','es/','zh/']) for (const slug of ['good-results','shattering-limits']) pages.push(`${lang}books/${slug}/index.html`);
   for (const file of pages) {
     await mkdir(dirname(resolve(target,file)), { recursive:true });

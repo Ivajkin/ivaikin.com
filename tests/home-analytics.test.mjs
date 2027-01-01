@@ -19,7 +19,7 @@ test('analytics records ordinary landing views with a query-free and fragment-fr
   for (const href of ['https://ivaikin.com/', 'https://ivaikin.com/ru/?utm_source=example#contact', 'https://ivaikin.com/?lang=invalid&private=value']) {
     const configs = executeAnalytics(html(), href).filter(args => args[0] === 'config');
     assert.equal(configs.length, 1);
-    assert.equal(configs[0][1], 'G-2Z5VJ13B20');
+    assert.equal(configs[0][1], 'G-7PL73GGY1E');
     assert.equal(configs[0][2].page_location, new URL(href).origin + new URL(href).pathname);
     assert.equal(configs[0][2].send_page_view, true);
     assert.equal(configs[0][2].allow_google_signals, false);
