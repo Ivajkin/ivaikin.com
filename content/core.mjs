@@ -9,6 +9,7 @@ export const identity = {
     ['YouTube', 'https://www.youtube.com/@TimothyIvaikin'],
     ['GitHub', 'https://github.com/Ivajkin'],
     ['Medium', 'https://ivaikin.medium.com/'],
+    ['Crunchbase', 'https://www.crunchbase.com/person/timothy-ivaikin-ef08'],
   ],
   // Source: credential PDF from HBX Support, 17.09.2018 (HBX ID 201700016183, July 2017 cohort, grade Pass).
   // No public verification URL yet; add `url` once a verifiable digital copy (CeDiD) is obtained.
