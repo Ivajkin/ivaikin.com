@@ -48,6 +48,34 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://ivaikin.com/zh/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ivaikin.com/about/"/>
   </url>
+  <url><loc>https://ivaikin.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ivaikin.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ivaikin.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ivaikin.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ivaikin.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ivaikin.com/"/>
+  </url>
+  <url><loc>https://ivaikin.com/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ivaikin.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ivaikin.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ivaikin.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ivaikin.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ivaikin.com/"/>
+  </url>
+  <url><loc>https://ivaikin.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ivaikin.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ivaikin.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ivaikin.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ivaikin.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ivaikin.com/"/>
+  </url>
+  <url><loc>https://ivaikin.com/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ivaikin.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ivaikin.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ivaikin.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ivaikin.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ivaikin.com/"/>
+  </url>
   <url><loc>https://ivaikin.com/books/good-results/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://ivaikin.com/books/good-results/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://ivaikin.com/ru/books/good-results/"/>
@@ -118,32 +146,4 @@
   <url><loc>https://ivaikin.com/ru/ladder/1/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://ivaikin.com/ladder/4/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://ivaikin.com/ru/ladder/4/</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://ivaikin.com/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ivaikin.com/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://ivaikin.com/ru/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://ivaikin.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://ivaikin.com/zh/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ivaikin.com/"/>
-  </url>
-  <url><loc>https://ivaikin.com/ru/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ivaikin.com/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://ivaikin.com/ru/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://ivaikin.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://ivaikin.com/zh/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ivaikin.com/"/>
-  </url>
-  <url><loc>https://ivaikin.com/es/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ivaikin.com/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://ivaikin.com/ru/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://ivaikin.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://ivaikin.com/zh/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ivaikin.com/"/>
-  </url>
-  <url><loc>https://ivaikin.com/zh/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ivaikin.com/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://ivaikin.com/ru/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://ivaikin.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://ivaikin.com/zh/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ivaikin.com/"/>
-  </url>
 </urlset>
