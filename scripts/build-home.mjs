@@ -125,6 +125,7 @@ gtag('js', new Date());
       <p class="hero-heading">${esc(c.hero)}</p>
       <p class="hero-intro">${esc(c.intro)}</p>
       <div class="hero-actions"><a class="button primary" href="#contact">${esc(c.cta)}${arrow}</a><a class="button secondary" href="#work">${esc(c.secondaryCta)}</a></div>
+      ${c.heroOffer ? `<div class="hero-offer" data-offer-id="${esc(c.heroOffer.id)}"><div class="hero-offer-top"><span class="hero-offer-eyebrow">${esc(c.heroOffer.eyebrow)}</span><span class="hero-offer-price">${esc(c.heroOffer.price)}</span></div><p class="hero-offer-title">${esc(c.heroOffer.title)}</p><p class="hero-offer-detail">${esc(c.heroOffer.detail)}</p><a class="text-link hero-offer-cta" href="#contact" data-offer-cta="${esc(c.heroOffer.id)}">${esc(c.heroOffer.cta)}${arrow}</a></div>` : ''}
       <p class="hero-identity">${esc(c.identity)} <a href="${c.aboutPath}">${esc(c.aboutLabel)}${arrow}</a></p>
     </div>
     <figure class="hero-portrait"><img src="/assets/front/portrait.webp" width="900" height="1200" alt="${esc(c.portraitAlt)}" fetchpriority="high" decoding="async"><figcaption>${esc(c.portraitCaption)}</figcaption></figure>

@@ -159,6 +159,13 @@ p{max-width:68ch}
 .contact-actions .button{padding-inline:24px;min-height:58px}
 .email-link{font-size:clamp(.9rem,1.65vw,1.25rem);font-weight:700}
 .contact-actions>p{font-size:.8rem;color:var(--muted);max-width:34ch}
+.hero-offer{margin-top:24px;padding:18px 20px;background:#eef3fa;border-left:3px solid #174276;border-radius:4px;max-width:56ch}
+.hero-offer-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;margin-bottom:6px}
+.hero-offer-eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#174276}
+.hero-offer-price{font-size:.78rem;font-weight:700;color:#fff;background:#174276;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.hero-offer-title{font-size:1.02rem;font-weight:700;line-height:1.35;color:var(--ink,#0d1b2a);margin:0}
+.hero-offer-detail{font-size:.86rem;line-height:1.6;color:var(--muted);margin:6px 0 10px}
+.hero-offer-cta{font-size:.85rem;font-weight:700;min-height:36px}
 .site-footer{padding:40px 0}
 .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:32px}
 .footer-brand{font-weight:700;text-decoration:none;font-size:1rem}

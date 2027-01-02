@@ -31,6 +31,14 @@ const additions = {
     intentSubjects: ['Project discussion', 'Partnership proposal', 'Interview or event invitation'],
     intentBodies: ['What needs to work:\nWho it is for:\nCurrent stage:\n', 'The opportunity:\nThe people involved:\nWhat we could do together:\n', 'Topic:\nAudience:\nFormat and proposed dates:\n'],
     socialAlt: 'Timothy Ivaikin — entrepreneur, founder and author',
+    heroOffer: {
+      id: 'en-turnaround-diagnostic-5k-15k',
+      eyebrow: 'Fixed-scope entry · 10 business days',
+      title: 'Executive AI & Architecture Turnaround Diagnostic',
+      price: '$5,000–$15,000 prepaid',
+      detail: 'Unblock stalled platforms, multi-vendor delivery, or AI-agent pipelines. Includes architecture audit, bottleneck map, and a 30–60 day shipping plan.',
+      cta: 'Request a diagnostic slot',
+    },
   },
   ru: {
     hero: 'Бизнес. Люди. Работающие системы.',
@@ -50,6 +58,14 @@ const additions = {
     intentSubjects: ['Обсуждение проекта', 'Предложение о партнёрстве', 'Приглашение на интервью или выступление'],
     intentBodies: ['Что должно заработать:\nДля кого:\nТекущий этап:\n', 'Возможность:\nУчастники:\nЧто можем сделать вместе:\n', 'Тема:\nАудитория:\nФормат и предполагаемые даты:\n'],
     socialAlt: 'Тимофей Ивайкин — предприниматель, основатель и автор',
+    heroOffer: {
+      id: 'ru-express-audit-300-500k',
+      eyebrow: 'Быстрый старт · 10 рабочих дней',
+      title: 'Экспресс-аудит и разблокировка ИТ/ИИ-контура',
+      price: '300–500 тыс. ₽ (предоплата)',
+      detail: 'Разбор застрявших CRM, порталов, интеграций и ИИ-агентов. Карта потерь в рублях, аудит подрядчиков и план запуска за 30–60 дней.',
+      cta: 'Забронировать слот аудита',
+    },
   },
   es: {
     hero: 'Negocio. Personas. Sistemas que funcionan.',
@@ -68,6 +84,14 @@ const additions = {
     intentSubjects: ['Hablemos de un proyecto', 'Propuesta de colaboración', 'Invitación a una entrevista o evento'],
     intentBodies: ['Qué debe funcionar:\nPara quién:\nSituación actual:\n', 'La oportunidad:\nPersonas involucradas:\nQué podemos hacer juntos:\n', 'Tema:\nPúblico:\nFormato y fechas propuestas:\n'],
     socialAlt: 'Timothy Ivaikin — emprendedor, fundador y autor',
+    heroOffer: {
+      id: 'es-turnaround-diagnostic-5k-15k',
+      eyebrow: 'Entrada de alcance fijo · 10 días hábiles',
+      title: 'Diagnóstico Ejecutivo de Arquitectura e IA',
+      price: '$5,000–$15,000 prepago',
+      detail: 'Desbloquea plataformas detenidas o automatización con IA. Mapa de cuellos de botella y plan de entrega en 30–60 días.',
+      cta: 'Solicitar diagnóstico',
+    },
   },
   zh: {
     hero: '业务。团队。切实运转的系统。',
@@ -86,6 +110,14 @@ const additions = {
     intentSubjects: ['项目讨论', '合作提议', '采访或活动邀请'],
     intentBodies: ['需要实现什么：\n面向哪些用户：\n目前阶段：\n', '合作机会：\n参与人员：\n我们可以共同做什么：\n', '主题：\n受众：\n形式与建议日期：\n'],
     socialAlt: 'Timothy Ivaikin — 企业家、创始人、作者',
+    heroOffer: {
+      id: 'zh-turnaround-diagnostic-5k-15k',
+      eyebrow: '固定范围启动 · 10 个工作日',
+      title: '企业级 AI 与系统架构诊断冲刺',
+      price: '$5,000–$15,000 预付',
+      detail: '打通停滞的平台交付、跨团队系统集成与 AI 智能体落地，输出瓶颈诊断图与 30–60 天可执行交付路线图。',
+      cta: '预约诊断名额',
+    },
   },
 };
 
